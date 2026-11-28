@@ -62,13 +62,13 @@
   "estimado_min": 7.0
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-28T10:46:05-06:00",
   "desde": "2026-11-28T09:56:31-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que solo la Mac pudiera hacer. Lo pendiente de Siniestros espera que guardes las claves del portal de Thona y que fusiones los cambios #39, #40 y #41. No cambié nada.",
   "url": "",
   "duraciones": [
-   1.1,
    0.8,
    3.5,
    0.9,
@@ -77,9 +77,10 @@
    23.6,
    0.8,
    2.8,
-   0.6
+   0.6,
+   49.6
   ],
-  "estimado_min": 1.9
+  "estimado_min": 3.1
  },
  "gerente-de-zara": {
   "estado": "trabajando",
