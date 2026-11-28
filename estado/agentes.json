@@ -41,13 +41,13 @@
   "estimado_min": 1.1
  },
  "sherlock": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-28T12:11:04-06:00",
   "desde": "2026-11-28T12:09:46-06:00",
   "que": "veredicto de beta",
-  "fase": "5/5 cerrando la corrida",
+  "resumen": "5c487d9456dbfebe38d4aa1fb5208679c5fefce3 incompleto",
   "url": "",
   "duraciones": [
-   18.2,
    121.0,
    127.2,
    1.5,
@@ -56,10 +56,10 @@
    1.0,
    10.4,
    4.4,
-   9.6
+   9.6,
+   1.3
   ],
-  "estimado_min": 7.0,
-  "fase_desde": "2026-11-28T12:10:59-06:00"
+  "estimado_min": 3.0
  },
  "chalan-local": {
   "estado": "termino",
