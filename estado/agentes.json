@@ -44,7 +44,7 @@
   "estado": "trabajando",
   "desde": "2026-11-28T12:09:46-06:00",
   "que": "veredicto de beta",
-  "fase": "",
+  "fase": "1/5 arrancando el agente",
   "url": "",
   "duraciones": [
    18.2,
@@ -58,7 +58,8 @@
    4.4,
    9.6
   ],
-  "estimado_min": 7.0
+  "estimado_min": 7.0,
+  "fase_desde": "2026-11-28T12:09:52-06:00"
  },
  "chalan-local": {
   "estado": "termino",
