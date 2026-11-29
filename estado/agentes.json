@@ -62,11 +62,10 @@
   "estimado_min": 6.0
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-28T19:21:35-06:00",
-  "desde": "2026-11-28T19:20:37-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-28T19:42:30-06:00",
   "que": "corrida programada",
-  "resumen": "No había nada que solo la Mac pudiera hacer hoy. Lo que sigue en Siniestros espera tu permiso para el segundo intento en el portal de Thona. No tienes que hacer nada más que eso, cuando quieras.",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.8,
