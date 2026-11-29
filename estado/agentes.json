@@ -44,7 +44,7 @@
   "estado": "trabajando",
   "desde": "2026-11-28T20:06:03-06:00",
   "que": "veredicto de beta",
-  "fase": "4/5 escribiendo el reporte y el botón",
+  "fase": "5/5 cerrando la corrida",
   "url": "",
   "duraciones": [
    1.1,
@@ -59,7 +59,7 @@
    7.6
   ],
   "estimado_min": 6.0,
-  "fase_desde": "2026-11-28T20:21:38-06:00"
+  "fase_desde": "2026-11-28T20:21:48-06:00"
  },
  "chalan-local": {
   "estado": "termino",
