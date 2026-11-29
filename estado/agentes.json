@@ -62,11 +62,10 @@
   "estimado_min": 13.1
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-29T06:16:24-06:00",
-  "desde": "2026-11-29T05:53:22-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-29T09:11:00-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que solo la Mac pudiera hacer. Lo único pendiente de ese tipo requiere entrar al portal real de Thona y eso necesita tu autorización. No tienes que hacer nada por ahora.",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.7,
