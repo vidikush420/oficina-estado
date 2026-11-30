@@ -62,13 +62,13 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-30T14:54:24-06:00",
   "desde": "2026-11-30T14:27:47-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Lo urgente de la Bitácora ya lo dejó hecho Claude; yo no tuve que tocar nada y cerré el aviso. En siniestros-cajas hay tres trabajos míos esperando revisión, así que no empecé nada nuevo. No tienes qu",
   "url": "",
   "duraciones": [
-   0.8,
    6.9,
    0.9,
    1.1,
@@ -77,9 +77,10 @@
    0.7,
    0.6,
    1.2,
-   5.7
+   5.7,
+   26.6
   ],
-  "estimado_min": 0.9
+  "estimado_min": 1.0
  },
  "gerente-de-zara": {
   "estado": "trabajando",
