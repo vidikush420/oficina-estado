@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T11:43:31-06:00",
-  "desde": "2026-11-30T11:36:38-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T11:48:39-06:00",
   "que": "corrida programada",
-  "resumen": "Sigue sin hacerse lo de marcar aprobada la revisión de Sherlock y encender el botón de producción: me está prohibido y no pude confirmar que la orden fuera tuya. Si la quieres, escríbela tú o pídele a",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.6,
