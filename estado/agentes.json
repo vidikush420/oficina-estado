@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T16:18:28-06:00",
-  "desde": "2026-11-30T16:14:56-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T16:55:49-06:00",
   "que": "corrida programada",
-  "resumen": "Una nota de la Bitácora que yo había dejado estaba desfasada respecto a lo último y no se podía aprobar. La puse al día; no cambia nada de la app. Ya está lista para que Aduana la revise. Tú no tienes",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.1,
