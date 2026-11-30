@@ -62,13 +62,13 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-30T11:15:26-06:00",
   "desde": "2026-11-30T11:14:15-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac. Marea está en pausa por decisión tuya, y en Siniestros tengo tres trabajos esperando que alguien los revise antes de empezar otro. Aparte, el robot qu",
   "url": "",
   "duraciones": [
-   5.0,
    3.4,
    1.0,
    0.8,
@@ -77,9 +77,10 @@
    23.0,
    0.7,
    19.9,
-   2.0
+   2.0,
+   1.2
   ],
-  "estimado_min": 2.7
+  "estimado_min": 1.6
  },
  "gerente-de-zara": {
   "estado": "trabajando",
