@@ -62,12 +62,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-30T17:53:11-06:00",
   "desde": "2026-11-30T17:52:07-06:00",
   "que": "",
+  "resumen": "Aduana había devuelto una propuesta vieja mía porque chocaba con cambios más nuevos. La actualicé para que ya no choque; solo agrega una línea al historial del proyecto. No cambia nada de la app. No t",
   "url": "",
   "duraciones": [
-   0.7,
    0.7,
    0.6,
    1.2,
@@ -76,10 +77,9 @@
    1.8,
    3.5,
    3.2,
-   3.5
+   3.5,
+   1.1
   ],
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
-  "fase_desde": "2026-11-30T17:52:07-06:00",
   "estimado_min": 2.5
  },
  "gerente-de-zara": {
