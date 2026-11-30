@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-11-27T09:10:30-06:00",
-  "desde": "2026-11-27T09:07:01-06:00",
-  "que": "a mano: cola: - [ ] [producto] **Reporte mensual · base y reglas** — migración reportes_mensuales (caja, mes, archivo original en Stor",
-  "resumen": "siniestros-cajas: push 403 (token sin escritura); migración 0007 lista en rama local, sin PR",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/46021814807",
+  "estado": "trabajando",
+  "desde": "2026-11-30T16:12:33-06:00",
+  "que": "a mano: cola: - [ ] **La guarda del sha exige que el commit aprobado traiga la guarda buena.** desplegar_produccion_seguro.sh hace res",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46524626167",
   "duraciones": [
    4.0,
    3.4,
