@@ -41,11 +41,10 @@
   "estimado_min": 1.1
  },
  "sherlock": {
-  "estado": "termino",
-  "cuando": "2026-11-30T11:31:07-06:00",
-  "desde": "2026-11-29T10:11:53-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T12:05:07-06:00",
   "que": "veredicto de beta",
-  "resumen": "esperando turno: Chalán local trabaja",
+  "fase": "",
   "url": "",
   "duraciones": [
    4.4,
