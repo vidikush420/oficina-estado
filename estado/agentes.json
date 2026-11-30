@@ -21,12 +21,11 @@
   "estimado_min": 3.6
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-11-30T15:46:09-06:00",
-  "desde": "2026-11-30T15:37:35-06:00",
-  "que": "revisando el PR #91 (chalan/2026-11-30-sha-aprobado-pipefail)",
-  "resumen": "PR #91 → ya revisado en este head (NO PASA por CI rojo), sin acción nueva",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46518571242",
+  "estado": "trabajando",
+  "desde": "2026-11-30T16:22:14-06:00",
+  "que": "revisando el PR #92 (chalan/2026-11-30-veredicto-heredado)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46526294034",
   "duraciones": [
    2.3,
    2.1,
