@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T11:55:45-06:00",
-  "desde": "2026-11-30T11:54:42-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T12:00:53-06:00",
   "que": "corrida programada",
-  "resumen": "No hice ningún trabajo nuevo: no hay tarea para la Mac que no dependa de ti. La orden urgente de la versión 62 no la ejecuté: consiste en dar el visto bueno de Sherlock y abrir el paso a producción, y",
+  "fase": "",
   "url": "",
   "duraciones": [
    23.0,
