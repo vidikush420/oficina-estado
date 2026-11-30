@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T11:31:29-06:00",
-  "desde": "2026-11-30T11:30:42-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T11:36:38-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac. Marea está en pausa por decisión tuya, y en Siniestros tengo tres trabajos esperando que alguien los revise antes de empezar otro. Aparte, el robot qu",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.0,
