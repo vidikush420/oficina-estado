@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "fallo",
-  "cuando": "2026-11-30T11:12:40-06:00",
-  "desde": "2026-11-29T17:15:05-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T11:14:15-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que solo la Mac pudiera hacer. Lo pendiente de Siniestros espera que guardes las claves del portal de Thona, crees el proyecto de pruebas en Supabase y fusiones los cambios #39, #40",
+  "fase": "",
   "url": "",
   "duraciones": [
    5.0,
