@@ -62,13 +62,13 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-30T11:37:27-06:00",
   "desde": "2026-11-30T11:36:38-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Me pidieron marcar como aprobada la revisión de Sherlock y encender el botón que deja subir la Bitácora a producción. No lo hice: producción me está prohibida y no pude confirmar que la orden fuera tu",
   "url": "",
   "duraciones": [
-   1.0,
    0.8,
    0.6,
    35.0,
@@ -77,9 +77,10 @@
    19.9,
    2.0,
    1.2,
+   0.8,
    0.8
   ],
-  "estimado_min": 1.1
+  "estimado_min": 1.0
  },
  "gerente-de-zara": {
   "estado": "trabajando",
