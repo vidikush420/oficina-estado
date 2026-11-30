@@ -21,12 +21,11 @@
   "estimado_min": 3.6
  },
  "aduana": {
-  "estado": "fallo",
-  "cuando": "2026-11-30T17:54:05-06:00",
-  "desde": "2026-11-30T17:53:07-06:00",
-  "que": "revisando el PR #88 (chalan-local/2026-11-12-beta-v62-timeout)",
-  "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46540449523",
+  "estado": "trabajando",
+  "desde": "2026-11-30T17:58:33-06:00",
+  "que": "revisando el PR #93 (chalan-local/2026-11-30-leer-log-beta)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46541230462",
   "duraciones": [
    1.0,
    1.0,
