@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T12:13:00-06:00",
-  "desde": "2026-11-30T12:12:20-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T12:18:08-06:00",
   "que": "corrida programada",
-  "resumen": "No hice nada nuevo en esta corrida. La orden urgente de la Bitácora pide aprobar la subida a producción y yo no tengo permiso para eso; si de verdad la quieres, díselo directamente a Claude en tu sesi",
+  "fase": "",
   "url": "",
   "duraciones": [
    2.0,
