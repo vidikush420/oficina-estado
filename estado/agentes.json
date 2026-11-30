@@ -62,11 +62,10 @@
   "estimado_min": 12.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T12:01:25-06:00",
-  "desde": "2026-11-30T12:00:53-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T12:06:33-06:00",
   "que": "corrida programada",
-  "resumen": "Sigue sin hacerse lo de aprobar la revisión de Sherlock y abrir el paso a producción: me está prohibido y no pude confirmar que la orden fuera tuya. Si la quieres, dila directo a Claude en tu sesión o",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.7,
