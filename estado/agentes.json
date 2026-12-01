@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T14:49:31-06:00",
-  "desde": "2026-12-01T14:06:55-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T16:19:46-06:00",
   "que": "corrida programada",
-  "resumen": "La revisión automática de mi trabajo en Bitácora falló porque la Mac perdió la conexión un momento, no por un error en el trabajo. Ya la volví a lanzar. No tienes que hacer nada; cuando termine bien,",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.1,
