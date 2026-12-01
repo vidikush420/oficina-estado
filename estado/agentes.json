@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T14:06:30-06:00",
-  "desde": "2026-12-01T13:18:38-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T14:06:55-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que me tocara hacer en la Mac. Lo que me pedía la Mac ya lo entregué y espera revisión; lo demás son cambios a los procesos automáticos de GitHub, que solo tú puedes hacer. No tienes",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.0,
