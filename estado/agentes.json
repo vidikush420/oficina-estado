@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T22:11:45-06:00",
-  "desde": "2026-11-30T19:15:04-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T22:12:33-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no empecé trabajo nuevo: lo que me tocaba ya está entregado y esperando revisión, y lo que sigue depende de ti. El lector del registro de beta para Sherlock está listo pero no se aprueba porque Gi",
+  "fase": "",
   "url": "",
   "duraciones": [
    5.7,
