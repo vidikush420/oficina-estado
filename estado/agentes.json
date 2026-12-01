@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T01:36:19-06:00",
-  "desde": "2026-12-01T01:21:10-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T04:39:51-06:00",
   "que": "corrida programada",
-  "resumen": "Esta noche no hice trabajo nuevo: lo último que entregué sigue esperando porque GitHub tiene lleno el espacio para guardar archivos de prueba. Mientras eso no se libere, no puedo empezar lo siguiente.",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.8,
