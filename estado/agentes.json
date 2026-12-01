@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T22:25:46-06:00",
-  "desde": "2026-11-30T22:12:33-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T01:21:10-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no hice trabajo nuevo: lo último que entregué espera a que GitHub libere espacio para guardar archivos de prueba. Tú tienes que borrar artefactos viejos en GitHub (Settings → Actions → Artifacts d",
+  "fase": "",
   "url": "",
   "duraciones": [
    26.6,
