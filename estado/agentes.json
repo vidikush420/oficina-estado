@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T05:40:42-06:00",
-  "desde": "2026-12-01T04:39:51-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T07:42:19-06:00",
   "que": "corrida programada",
-  "resumen": "Mi trabajo de la Bitácora (la herramienta para leer el registro de la versión de pruebas) ya está hecho y esperando revisión. Hoy solo corregí una línea de instrucciones que Aduana había observado. Lo",
+  "fase": "",
   "url": "",
   "duraciones": [
    3.5,
