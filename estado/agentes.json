@@ -66,7 +66,7 @@
   "estado": "trabajando",
   "desde": "2026-12-01T14:06:55-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "fase": "Bitácora: 3/4 reintentando CI del PR 93",
   "url": "",
   "duraciones": [
    1.0,
@@ -80,7 +80,8 @@
    25.9,
    47.9
   ],
-  "estimado_min": 16.9
+  "estimado_min": 16.9,
+  "fase_desde": "2026-12-01T14:40:30-06:00"
  },
  "gerente-de-zara": {
   "estado": "termino",
