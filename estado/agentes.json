@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-01T11:11:19-06:00",
   "desde": "2026-12-01T10:45:26-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no hice trabajo nuevo: lo que me tocaba ya está hecho y esperando revisión. La revisión automática de la Bitácora falla porque GitHub tiene lleno su espacio para guardar archivos de prueba, no por",
   "url": "",
   "duraciones": [
-   3.5,
    1.1,
    1.0,
    1.1,
@@ -78,9 +78,10 @@
    15.2,
    60.9,
    18.5,
-   7.8
+   7.8,
+   25.9
   ],
-  "estimado_min": 10.5
+  "estimado_min": 14.2
  },
  "gerente-de-zara": {
   "estado": "termino",
