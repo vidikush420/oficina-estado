@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-01T14:49:31-06:00",
   "desde": "2026-12-01T14:06:55-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 3/4 reintentando CI del PR 93",
+  "resumen": "La revisión automática de mi trabajo en Bitácora falló porque la Mac perdió la conexión un momento, no por un error en el trabajo. Ya la volví a lanzar. No tienes que hacer nada; cuando termine bien,",
   "url": "",
   "duraciones": [
-   1.0,
    1.1,
    176.7,
    13.2,
@@ -78,10 +78,10 @@
    18.5,
    7.8,
    25.9,
-   47.9
+   47.9,
+   42.6
   ],
-  "estimado_min": 16.9,
-  "fase_desde": "2026-12-01T14:40:30-06:00"
+  "estimado_min": 22.2
  },
  "gerente-de-zara": {
   "estado": "termino",
