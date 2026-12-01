@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-11-30T19:16:12-06:00",
   "desde": "2026-11-30T19:15:04-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no hice trabajo nuevo. Lo último que entregué (la herramienta para leer el registro de errores de beta) está bien, pero GitHub tiene el almacenamiento de archivos de prueba lleno y por eso la revi",
   "url": "",
   "duraciones": [
-   0.6,
    1.2,
    5.7,
    26.6,
@@ -78,7 +78,8 @@
    3.2,
    3.5,
    1.1,
-   1.0
+   1.0,
+   1.1
   ],
   "estimado_min": 2.5
  },
