@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-11-30T17:55:09-06:00",
-  "desde": "2026-11-30T17:54:10-06:00",
+  "estado": "trabajando",
+  "desde": "2026-11-30T19:15:04-06:00",
   "que": "corrida programada",
-  "resumen": "Ya había terminado la herramienta que deja a Sherlock leer los errores de la versión de prueba. Aduana solo objetó un texto desactualizado y que la revisión automática falló porque GitHub se quedó sin",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.6,
