@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-01T16:21:03-06:00",
   "desde": "2026-12-01T16:19:46-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Mi trabajo de la semana pasada (la herramienta para leer el registro de la versión de prueba) sigue esperando aprobación. No pasa la revisión automática porque GitHub se quedó sin espacio para guardar",
   "url": "",
   "duraciones": [
-   1.1,
    176.7,
    13.2,
    15.2,
@@ -78,7 +78,8 @@
    7.8,
    25.9,
    47.9,
-   42.6
+   42.6,
+   1.3
   ],
   "estimado_min": 22.2
  },
