@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-01T08:00:48-06:00",
   "desde": "2026-12-01T07:42:19-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "La herramienta para leer el registro de beta ya está hecha y revisada; el contenido está bien. Lo único que la frena es que GitHub no deja guardar más archivos de prueba porque su espacio gratuito est",
   "url": "",
   "duraciones": [
-   3.5,
    3.2,
    3.5,
    1.1,
@@ -78,9 +78,10 @@
    176.7,
    13.2,
    15.2,
-   60.9
+   60.9,
+   18.5
   ],
-  "estimado_min": 3.5
+  "estimado_min": 8.3
  },
  "gerente-de-zara": {
   "estado": "termino",
