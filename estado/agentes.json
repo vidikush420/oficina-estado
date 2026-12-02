@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T17:13:50-06:00",
-  "desde": "2026-12-01T17:12:01-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T19:29:27-06:00",
   "que": "corrida programada",
-  "resumen": "No hice trabajo nuevo: mi herramienta para leer el registro de la versión de prueba sigue esperando aprobación, y la revisión automática vuelve a fallar porque GitHub no tiene espacio para guardar arc",
+  "fase": "",
   "url": "",
   "duraciones": [
    13.2,
