@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-02T07:20:47-06:00",
-  "desde": "2026-12-02T07:19:55-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-02T10:41:43-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy tampoco empecé trabajo nuevo: lo que me tocaba ya está entregado y espera revisión, y lo único que frena la Bitácora es un fallo de las pruebas automáticas de GitHub que no depende de mí. No tiene",
+  "fase": "",
   "url": "",
   "duraciones": [
    25.9,
