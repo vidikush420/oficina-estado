@@ -63,13 +63,13 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-02T03:21:54-06:00",
   "desde": "2026-12-02T03:20:39-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "No tienes que hacer nada por esta corrida; si quieres destrabar, revisa o cierra los trabajos viejos de Marea (#167 y #151) y mira por qué falla la máquina de pruebas.",
   "url": "",
   "duraciones": [
-   18.5,
    7.8,
    25.9,
    47.9,
@@ -78,9 +78,10 @@
    1.8,
    12.5,
    34.6,
-   5.2
+   5.2,
+   1.2
   ],
-  "estimado_min": 15.5
+  "estimado_min": 10.2
  },
  "gerente-de-zara": {
   "estado": "termino",
