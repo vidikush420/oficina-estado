@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T19:41:57-06:00",
-  "desde": "2026-12-01T19:29:27-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T20:18:45-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy tampoco había nada nuevo que me tocara. Mi trabajo en la Bitácora sigue esperando que GitHub tenga espacio para guardar archivos de prueba, y los de siniestros-cajas esperan revisión. Además, la h",
+  "fase": "",
   "url": "",
   "duraciones": [
    15.2,
