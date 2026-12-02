@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-02T03:21:54-06:00",
-  "desde": "2026-12-02T03:20:39-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-02T07:19:55-06:00",
   "que": "corrida programada",
-  "resumen": "No tienes que hacer nada por esta corrida; si quieres destrabar, revisa o cierra los trabajos viejos de Marea (#167 y #151) y mira por qué falla la máquina de pruebas.",
+  "fase": "",
   "url": "",
   "duraciones": [
    7.8,
