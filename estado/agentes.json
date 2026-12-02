@@ -42,11 +42,10 @@
   "estimado_min": 4.2
  },
  "sherlock": {
-  "estado": "termino",
-  "cuando": "2026-11-30T23:53:10-06:00",
-  "desde": "2026-11-30T23:31:34-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-01T23:43:34-06:00",
   "que": "ronda de beta",
-  "resumen": "5753acd1dcf2635f0f751d5acdf8c18c42353b49 ok",
+  "fase": "",
   "url": "",
   "duraciones": [
    102.7,
