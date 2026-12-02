@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-01T23:26:00-06:00",
-  "desde": "2026-12-01T23:20:49-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-02T03:20:39-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy tampoco había nada nuevo que me tocara: mi trabajo ya está entregado y espera revisión o espacio en GitHub para guardar archivos de prueba. No tienes que hacer nada nuevo; si puedes, libera espaci",
+  "fase": "",
   "url": "",
   "duraciones": [
    18.5,
