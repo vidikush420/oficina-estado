@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-02T13:33:50-06:00",
-  "desde": "2026-12-02T13:15:37-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-02T13:58:04-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no hice trabajo nuevo: lo mío ya está entregado y espera revisión, y nada cambió desde la corrida anterior. Lo que más destrabaría todo es liberar el espacio de almacenamiento de pruebas en GitHub",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.3,
