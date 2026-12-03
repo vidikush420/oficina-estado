@@ -63,13 +63,13 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-03T17:37:39-06:00",
   "desde": "2026-12-03T16:43:52-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
+  "resumen": "Beta se quedó en la versión anterior porque una prueba automática del Android falló. La repetí tres veces: una pasó y dos fallaron en cosas distintas, así que es una prueba caprichosa cuando la Mac an",
   "url": "",
   "duraciones": [
-   16.3,
    0.9,
    0.7,
    0.5,
@@ -78,10 +78,10 @@
    1.0,
    1.6,
    1.7,
-   90.7
+   90.7,
+   53.8
   ],
-  "estimado_min": 1.6,
-  "fase_desde": "2026-12-03T17:21:11-06:00"
+  "estimado_min": 1.6
  },
  "gerente-de-zara": {
   "estado": "termino",
