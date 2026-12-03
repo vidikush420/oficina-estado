@@ -21,12 +21,11 @@
   "estimado_min": 3.5
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:50:51-06:00",
-  "desde": "2026-12-03T14:48:29-06:00",
-  "que": "revisando el PR #45 (chalan/2026-12-03-lector-libgl)",
-  "resumen": "PR #45 → PASA, fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47199696454",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:53:23-06:00",
+  "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47200138282",
   "duraciones": [
    1.3,
    28.0,
