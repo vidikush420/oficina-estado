@@ -63,11 +63,10 @@
   "estimado_min": 12.6
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-02T22:42:19-06:00",
-  "desde": "2026-12-02T21:52:04-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-02T23:09:12-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada nuevo que yo pudiera hacer. Mi trabajo pendiente de Bitácora ya está entregado, pero GitHub lo marca en rojo porque se llenó su espacio de almacenamiento, no por un error del código.",
+  "fase": "",
   "url": "",
   "duraciones": [
    5.2,
