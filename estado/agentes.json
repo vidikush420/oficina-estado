@@ -1,12 +1,12 @@
 {
  "chalan": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-03T12:42:05-06:00",
   "desde": "2026-12-03T12:39:23-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "siniestros-cajas: lector·conexión listo en rama local, pero push 403 (token sin escritura); sin PR",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47175263896",
   "duraciones": [
-   4.7,
    4.9,
    5.7,
    3.1,
@@ -15,10 +15,10 @@
    3.5,
    3.7,
    4.2,
-   3.4
+   3.4,
+   2.7
   ],
-  "estimado_min": 3.6,
-  "fase_desde": "2026-12-03T12:42:00-06:00"
+  "estimado_min": 3.5
  },
  "aduana": {
   "estado": "fallo",
