@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T17:52:41-06:00",
   "que": "revisando el PR #96 (chalan-local/2026-12-03-permiso-escritura-estado)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47230766474",
   "duraciones": [
    0.6,
@@ -38,7 +38,8 @@
    2.2,
    2.3
   ],
-  "estimado_min": 1.4
+  "estimado_min": 1.4,
+  "fase_desde": "2026-12-03T17:54:13-06:00"
  },
  "sherlock": {
   "estado": "termino",
