@@ -64,13 +64,12 @@
  },
  "chalan-local": {
   "estado": "termino",
-  "cuando": "2026-12-03T15:13:52-06:00",
+  "cuando": "2026-12-03T15:13:57-06:00",
   "desde": "2026-12-03T15:12:14-06:00",
   "que": "corrida programada",
   "resumen": "Volví a revisar y no hay nada nuevo que solo la Mac pueda hacer. Lo pendiente espera tu aprobación (cambios 95 y 96 de la Bitácora, 39 de Siniestros). No tienes que hacer nada nuevo.",
   "url": "",
   "duraciones": [
-   1.5,
    16.0,
    16.3,
    0.9,
@@ -79,7 +78,8 @@
    2.5,
    2.7,
    1.0,
-   1.6
+   1.6,
+   1.7
   ],
   "estimado_min": 1.6
  },
