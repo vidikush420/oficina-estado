@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-03T17:33:06-06:00",
-  "desde": "2026-12-03T17:29:56-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T17:50:54-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "resumen": "Lector · conexión hecha y probada en rama local, pero el push a GitHub dio 403: sin PR",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47227770374",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47230908717",
   "duraciones": [
    3.4,
    3.5,
