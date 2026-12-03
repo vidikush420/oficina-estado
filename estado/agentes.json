@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:22:34-06:00",
-  "desde": "2026-12-03T14:21:55-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:25:10-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada nuevo que yo pudiera hacer. Lo bueno: la herramienta para leer el registro de pruebas ya quedó aprobada e integrada. Falta un paso tuyo: autorizar una vez el acceso a esa lectura (el",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.8,
