@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-02T23:14:56-06:00",
-  "desde": "2026-12-02T23:09:12-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T01:53:19-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no hice trabajo nuevo: lo que entregué sigue esperando revisión y nada cambió desde hace un rato. Lo que lo destraba es liberar el espacio de almacenamiento de pruebas en GitHub (Settings → Action",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.2,
