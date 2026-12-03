@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:25:41-06:00",
-  "desde": "2026-12-03T14:25:10-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:42:06-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada nuevo que yo pudiera hacer. Lo que entregué ya está integrado o esperando revisión. No tienes que hacer nada.",
+  "fase": "",
   "url": "",
   "duraciones": [
    136.3,
