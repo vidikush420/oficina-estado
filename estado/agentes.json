@@ -62,13 +62,12 @@
  },
  "chalan-local": {
   "estado": "termino",
-  "cuando": "2026-12-03T12:35:18-06:00",
+  "cuando": "2026-12-03T12:35:35-06:00",
   "desde": "2026-12-03T12:19:19-06:00",
   "que": "corrida programada",
-  "resumen": "Bitácora: CI de #93 repetido en verde",
+  "resumen": "Una de las pruebas automáticas de la herramienta para leer la bitácora de pruebas había salido en rojo por un problema de almacenamiento de GitHub, no por un error del trabajo. La repetí y ahora pasó.",
   "url": "",
   "duraciones": [
-   3.5,
    11.4,
    18.2,
    0.8,
@@ -77,9 +76,10 @@
    50.2,
    5.7,
    1.5,
-   16.0
+   16.0,
+   16.3
   ],
-  "estimado_min": 8.6
+  "estimado_min": 13.7
  },
  "gerente-de-zara": {
   "estado": "termino",
