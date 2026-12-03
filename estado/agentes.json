@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T15:14:58-06:00",
   "que": "revisando el PR #94 (chalan/2026-12-03-pie-shell-propio)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47204502885",
   "duraciones": [
    4.0,
@@ -38,7 +38,8 @@
    0.5,
    0.6
   ],
-  "estimado_min": 0.6
+  "estimado_min": 0.6,
+  "fase_desde": "2026-12-03T15:15:22-06:00"
  },
  "sherlock": {
   "estado": "termino",
