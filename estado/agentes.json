@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T14:20:44-06:00",
   "que": "revisando el PR #44 (chalan/2026-12-03-lector-dockerfile-contexto)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47194893590",
   "duraciones": [
    4.5,
@@ -38,7 +38,8 @@
    0.7,
    0.4
   ],
-  "estimado_min": 2.6
+  "estimado_min": 2.6,
+  "fase_desde": "2026-12-03T14:21:12-06:00"
  },
  "sherlock": {
   "estado": "termino",
