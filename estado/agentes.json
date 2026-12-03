@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:44:34-06:00",
-  "desde": "2026-12-03T14:42:06-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:51:35-06:00",
   "que": "corrida programada",
-  "resumen": "Arreglé lo que llenaba el espacio de archivos temporales de GitHub: ahora se guardan 3 días en vez de 7 o 30, y si no caben ya no ponen en rojo una prueba que sí pasó. Como toca los flujos automáticos",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.4,
