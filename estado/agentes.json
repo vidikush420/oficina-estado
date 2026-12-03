@@ -65,7 +65,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T14:51:35-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
+  "fase": "Bitácora: 3/4 corriendo pruebas",
   "url": "",
   "duraciones": [
    1.4,
@@ -80,7 +80,7 @@
    2.5
   ],
   "estimado_min": 2.0,
-  "fase_desde": "2026-12-03T14:53:03-06:00"
+  "fase_desde": "2026-12-03T14:53:29-06:00"
  },
  "gerente-de-zara": {
   "estado": "termino",
