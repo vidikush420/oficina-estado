@@ -64,13 +64,12 @@
  },
  "chalan-local": {
   "estado": "termino",
-  "cuando": "2026-12-02T21:53:28-06:00",
+  "cuando": "2026-12-02T22:42:19-06:00",
   "desde": "2026-12-02T21:52:04-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no hice trabajo nuevo: lo que tengo entregado sigue esperando revisión y nada cambió desde la última vez. Lo que lo destraba es liberar el espacio de almacenamiento de pruebas en GitHub (Settings",
+  "resumen": "Hoy no había nada nuevo que yo pudiera hacer. Mi trabajo pendiente de Bitácora ya está entregado, pero GitHub lo marca en rojo porque se llenó su espacio de almacenamiento, no por un error del código.",
   "url": "",
   "duraciones": [
-   34.6,
    5.2,
    1.2,
    0.9,
@@ -79,7 +78,8 @@
    18.2,
    0.8,
    136.3,
-   1.4
+   1.4,
+   50.2
   ],
   "estimado_min": 4.3
  },
