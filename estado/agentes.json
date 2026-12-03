@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-03T12:42:05-06:00",
-  "desde": "2026-12-03T12:39:23-06:00",
-  "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "resumen": "siniestros-cajas: lector·conexión listo en rama local, pero push 403 (token sin escritura); sin PR",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47175263896",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:57:18-06:00",
+  "que": "PR #94 devuelto por Aduana",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47199117370",
   "duraciones": [
    4.9,
    5.7,
