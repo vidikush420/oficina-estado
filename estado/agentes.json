@@ -21,12 +21,11 @@
   "estimado_min": 3.4
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-03T15:25:54-06:00",
-  "desde": "2026-12-03T15:24:22-06:00",
-  "que": "revisando el PR #26 (claude/resumen2026-siempre-actual)",
-  "resumen": "PR #26 sistemas-vidal → PASA, fusionado",
-  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/47206200214",
+  "estado": "trabajando",
+  "desde": "2026-12-03T15:41:56-06:00",
+  "que": "revisando el PR #27 (claude/resumen2026-pin-siempre)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/47209362718",
   "duraciones": [
    0.6,
    2.4,
