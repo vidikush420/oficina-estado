@@ -21,12 +21,11 @@
   "estimado_min": 3.4
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:53:52-06:00",
-  "desde": "2026-12-03T14:53:23-06:00",
-  "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
-  "resumen": "PR #95 → ya revisado en este head (NO PASA por tocar workflows), sin acción nueva",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47200138282",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:58:09-06:00",
+  "que": "revisando el PR #94 (chalan/2026-12-03-pie-shell-propio)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47200680652",
   "duraciones": [
    28.0,
    15.6,
