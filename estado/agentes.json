@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T16:42:56-06:00",
-  "desde": "2026-12-03T15:12:14-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T16:43:52-06:00",
   "que": "corrida programada",
-  "resumen": "Volví a revisar y no hay nada nuevo que solo la Mac pueda hacer. Lo pendiente espera tu aprobación (cambios 95 y 96 de la Bitácora, 39, 40 y 41 de Siniestros) o datos de Sunday que faltan. No tienes q",
+  "fase": "",
   "url": "",
   "duraciones": [
    16.3,
