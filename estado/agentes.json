@@ -21,12 +21,11 @@
   "estimado_min": 3.5
  },
  "aduana": {
-  "estado": "fallo",
-  "cuando": "2026-12-03T12:37:41-06:00",
-  "desde": "2026-12-03T12:37:18-06:00",
-  "que": "revisando el PR #88 (chalan-local/2026-11-12-beta-v62-timeout)",
-  "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46540449523",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:20:44-06:00",
+  "que": "revisando el PR #44 (chalan/2026-12-03-lector-dockerfile-contexto)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47194893590",
   "duraciones": [
    4.5,
    4.2,
