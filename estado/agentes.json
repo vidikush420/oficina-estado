@@ -62,13 +62,13 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-03T17:54:02-06:00",
   "desde": "2026-12-03T17:52:08-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
+  "resumen": "Una nota de investigación vieja de la Bitácora se había desfasado del resto del trabajo; la puse al día. Es solo texto, no cambia la app. Falta que Aduana la revise de nuevo. No tienes que hacer nada.",
   "url": "",
   "duraciones": [
-   0.5,
    2.5,
    2.7,
    1.0,
@@ -77,10 +77,10 @@
    90.7,
    53.8,
    3.7,
-   0.8
+   0.8,
+   1.9
   ],
-  "estimado_min": 2.1,
-  "fase_desde": "2026-12-03T17:53:21-06:00"
+  "estimado_min": 2.2
  },
  "gerente-de-zara": {
   "estado": "termino",
