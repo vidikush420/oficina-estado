@@ -22,7 +22,7 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-03T12:37:12-06:00",
+  "desde": "2026-12-03T12:37:18-06:00",
   "que": "revisando el PR #88 (chalan-local/2026-11-12-beta-v62-timeout)",
   "fase": "",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/46540449523",
