@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T14:54:15-06:00",
-  "desde": "2026-12-03T14:51:35-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T15:10:21-06:00",
   "que": "corrida programada",
-  "resumen": "Averigüé por qué el despliegue a producción no podía anotar su resultado en el archivo de estado: el permiso que le dimos era solo de lectura. Preparé el cambio a permiso de escritura. Como toca la pa",
+  "fase": "",
   "url": "",
   "duraciones": [
    50.2,
