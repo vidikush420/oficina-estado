@@ -20,12 +20,11 @@
   "estimado_min": 3.6
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-03T12:31:13-06:00",
-  "desde": "2026-12-03T12:29:55-06:00",
-  "que": "revisando el PR #43 (chalan/2026-12-03-lector-servicio)",
-  "resumen": "PR #43 → OJO (cosmético); ya aparecía fusionado, no lo fusioné yo",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47174403944",
+  "estado": "trabajando",
+  "desde": "2026-12-03T12:35:29-06:00",
+  "que": "revisando el PR #93 (chalan-local/2026-11-30-leer-log-beta)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47175458009",
   "duraciones": [
    8.6,
    4.1,
