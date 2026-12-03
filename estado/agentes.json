@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T17:37:39-06:00",
-  "desde": "2026-12-03T16:43:52-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T17:38:43-06:00",
   "que": "corrida programada",
-  "resumen": "Beta se quedó en la versión anterior porque una prueba automática del Android falló. La repetí tres veces: una pasó y dos fallaron en cosas distintas, así que es una prueba caprichosa cuando la Mac an",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.9,
