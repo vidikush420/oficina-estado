@@ -62,13 +62,13 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-03T12:35:18-06:00",
   "desde": "2026-12-03T12:19:19-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 3/4 repitiendo CI del PR #93",
+  "resumen": "Bitácora: CI de #93 repetido en verde",
   "url": "",
   "duraciones": [
-   0.9,
    3.5,
    11.4,
    18.2,
@@ -77,10 +77,10 @@
    1.4,
    50.2,
    5.7,
-   1.5
+   1.5,
+   16.0
   ],
-  "estimado_min": 4.6,
-  "fase_desde": "2026-12-03T12:20:51-06:00"
+  "estimado_min": 8.6
  },
  "gerente-de-zara": {
   "estado": "termino",
