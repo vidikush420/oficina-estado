@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T13:15:58-06:00",
-  "desde": "2026-12-03T13:15:05-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T14:21:55-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada nuevo que yo pudiera hacer: lo que entregué sigue esperando revisión y lo demás necesita datos o accesos tuyos. Un detalle: el aparato que sube versiones de prueba a beta no ha podid",
+  "fase": "",
   "url": "",
   "duraciones": [
    18.2,
