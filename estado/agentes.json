@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T17:42:25-06:00",
-  "desde": "2026-12-03T17:38:43-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T17:45:28-06:00",
   "que": "corrida programada",
-  "resumen": "Dos cambios míos de Bitácora (el de liberar espacio de pruebas en GitHub y el de dejar que producción anote su resultado) se habían quedado atorados por chocar con cambios nuevos. Los puse al día y la",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.7,
