@@ -21,13 +21,13 @@
   "fase_desde": "2026-12-03T12:35:58-06:00"
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-03T12:36:09-06:00",
   "desde": "2026-12-03T12:35:29-06:00",
   "que": "revisando el PR #93 (chalan-local/2026-11-30-leer-log-beta)",
-  "fase": "1/4 leyendo el PR",
+  "resumen": "PR #93 → ya revisado en este head (3d25ac0); sin acción, no fusionado",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47175458009",
   "duraciones": [
-   8.6,
    4.1,
    4.5,
    4.2,
@@ -36,10 +36,10 @@
    28.0,
    15.6,
    4.0,
-   1.3
+   1.3,
+   0.7
   ],
-  "estimado_min": 4.2,
-  "fase_desde": "2026-12-03T12:35:52-06:00"
+  "estimado_min": 4.0
  },
  "sherlock": {
   "estado": "termino",
