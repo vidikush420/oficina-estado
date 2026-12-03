@@ -45,7 +45,7 @@
   "estado": "trabajando",
   "desde": "2026-12-02T23:30:06-06:00",
   "que": "ronda de beta",
-  "fase": "1/5 arrancando el agente",
+  "fase": "2/5 leyendo instrucciones y estado de beta",
   "url": "",
   "duraciones": [
    7.6,
@@ -60,7 +60,7 @@
    45.0
   ],
   "estimado_min": 12.6,
-  "fase_desde": "2026-12-02T23:32:10-06:00"
+  "fase_desde": "2026-12-02T23:32:31-06:00"
  },
  "chalan-local": {
   "estado": "termino",
