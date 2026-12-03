@@ -21,12 +21,11 @@
   "estimado_min": 3.4
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-03T17:54:22-06:00",
-  "desde": "2026-12-03T17:52:41-06:00",
-  "que": "revisando el PR #96 (chalan-local/2026-12-03-permiso-escritura-estado)",
-  "resumen": "PR #96 → ya revisado en este head (NO PASA por workflows), sin acción nueva",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47230766474",
+  "estado": "trabajando",
+  "desde": "2026-12-03T17:55:11-06:00",
+  "que": "revisando el PR #88 (chalan-local/2026-11-12-beta-v62-timeout)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47231470899",
   "duraciones": [
    0.7,
    1.3,
