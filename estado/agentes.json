@@ -63,11 +63,10 @@
   "estimado_min": 18.7
  },
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-03T01:54:48-06:00",
-  "desde": "2026-12-03T01:53:19-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-03T12:19:19-06:00",
   "que": "corrida programada",
-  "resumen": "No empecé trabajo nuevo: la herramienta para que Sherlock lea el registro de pruebas ya está hecha y esperando en el PR #93. Está detenida solo porque la revisión automática falla al guardar sus fotos",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.9,
