@@ -66,7 +66,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T14:51:35-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 4/4 abriendo el PR",
+  "fase": "Bitácora: PR 96 abierto",
   "url": "",
   "duraciones": [
    1.4,
@@ -81,7 +81,7 @@
    2.5
   ],
   "estimado_min": 2.0,
-  "fase_desde": "2026-12-03T14:53:42-06:00"
+  "fase_desde": "2026-12-03T14:54:06-06:00"
  },
  "gerente-de-zara": {
   "estado": "termino",
