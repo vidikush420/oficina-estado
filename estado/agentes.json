@@ -3,7 +3,7 @@
   "estado": "trabajando",
   "desde": "2026-12-04T11:25:38-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "fase": "",
+  "fase": "1/5 leyendo el proyecto",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47386538081",
   "duraciones": [
    3.5,
@@ -17,7 +17,8 @@
    3.2,
    4.0
   ],
-  "estimado_min": 3.4
+  "estimado_min": 3.4,
+  "fase_desde": "2026-12-04T11:27:18-06:00"
  },
  "aduana": {
   "estado": "termino",
