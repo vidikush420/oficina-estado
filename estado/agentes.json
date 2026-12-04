@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-03T19:32:38-06:00",
   "que": "revisando el PR #98 (chalan-local/2026-12-03-tope-nivel2-dd)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/47244313714",
   "duraciones": [
    1.4,
@@ -38,7 +38,8 @@
    1.4,
    2.2
   ],
-  "estimado_min": 1.4
+  "estimado_min": 1.4,
+  "fase_desde": "2026-12-03T19:34:42-06:00"
  },
  "sherlock": {
   "estado": "trabajando",
