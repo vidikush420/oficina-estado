@@ -1,12 +1,12 @@
 {
  "chalan": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-04T11:29:21-06:00",
   "desde": "2026-12-04T11:25:38-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "fase": "4/5 abriendo el PR",
+  "resumen": "no se pudo subir la rama a siniestros-cajas (403 sin permiso de escritura); trabajo listo en rama local chalan/2026-12-04-lector-conexion",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47386538081",
   "duraciones": [
-   3.5,
    3.7,
    4.2,
    3.4,
@@ -15,10 +15,10 @@
    3.4,
    2.5,
    3.2,
-   4.0
+   4.0,
+   3.7
   ],
-  "estimado_min": 3.4,
-  "fase_desde": "2026-12-04T11:29:08-06:00"
+  "estimado_min": 3.4
  },
  "aduana": {
   "estado": "termino",
