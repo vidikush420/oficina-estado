@@ -63,13 +63,13 @@
   "estimado_min": 22.1
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-03T19:28:44-06:00",
   "desde": "2026-12-03T19:15:07-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 4/4 abriendo el PR",
+  "resumen": "Las pruebas largas de la Bitácora a veces se quedaban colgadas más de una hora sin avisar. Ahora cada parte tiene un límite de tiempo: si una se atora, se marca como fallida y las demás siguen. Tambié",
   "url": "",
   "duraciones": [
-   2.5,
    2.7,
    1.0,
    1.6,
@@ -78,10 +78,10 @@
    53.8,
    3.7,
    0.8,
-   1.9
+   1.9,
+   13.6
   ],
-  "estimado_min": 2.2,
-  "fase_desde": "2026-12-03T19:28:18-06:00"
+  "estimado_min": 2.3
  },
  "gerente-de-zara": {
   "estado": "termino",
