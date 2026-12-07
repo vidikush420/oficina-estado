@@ -63,13 +63,13 @@
   "fase_desde": "2026-12-07T08:15:00-06:00"
  },
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-07T17:31:55-06:00",
   "desde": "2026-12-07T17:31:46-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac sin que antes decidas o hagas algo tú: aprobar los cambios de Bitácora que tocan los despliegues, o destrabar Thona y Sunday. No tienes que hacer nada",
   "url": "",
   "duraciones": [
-   0.2,
    0.3,
    0.3,
    12.4,
@@ -78,7 +78,8 @@
    0.2,
    0.2,
    29.1,
-   179.4
+   179.4,
+   0.1
   ],
   "estimado_min": 0.3
  },
