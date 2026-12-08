@@ -21,12 +21,11 @@
   "estimado_min": 3.2
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-08T03:47:59-06:00",
-  "desde": "2026-12-08T03:44:33-06:00",
-  "que": "revisando el PR #48 (chalan/2026-12-08-detalles-lector)",
-  "resumen": "PR #48 → OJO cosmético, fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48032457654",
+  "estado": "trabajando",
+  "desde": "2026-12-08T04:19:55-06:00",
+  "que": "revisando el PR #49 (chalan/2026-12-08-tope-30mb)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48038531797",
   "duraciones": [
    1.7,
    1.4,
