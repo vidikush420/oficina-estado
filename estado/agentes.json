@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-08T04:51:30-06:00",
-  "desde": "2026-12-08T04:50:02-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-08T04:56:09-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · subir todo en un PDF** — la caja sube un solo PDF con el expediente completo; el lector lo s",
-  "resumen": "siniestros-cajas: tarea ya hecha (#51) y push 403 sin permiso; sin PR",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48043562332",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48044642848",
   "duraciones": [
    2.5,
    3.2,
