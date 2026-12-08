@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-08T05:39:54-06:00",
   "que": "revisando el PR #56 (chalan/2026-12-08-lector-omp)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48051880180",
   "duraciones": [
    6.2,
@@ -38,7 +38,8 @@
    2.5,
    2.5
   ],
-  "estimado_min": 2.5
+  "estimado_min": 2.5,
+  "fase_desde": "2026-12-08T05:42:26-06:00"
  },
  "sherlock": {
   "estado": "fallo",
