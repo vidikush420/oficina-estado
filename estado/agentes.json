@@ -21,13 +21,13 @@
   "estimado_min": 2.9
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-08T06:01:30-06:00",
   "desde": "2026-12-08T05:58:23-06:00",
   "que": "revisando el PR #57 (chalan/2026-12-08-lector-contencion)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #57 → OJO (cosmético), fusionado",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48054861190",
   "duraciones": [
-   3.4,
    2.5,
    0.7,
    4.9,
@@ -36,10 +36,10 @@
    2.2,
    2.5,
    2.5,
-   3.3
+   3.3,
+   3.1
   ],
-  "estimado_min": 2.5,
-  "fase_desde": "2026-12-08T06:01:18-06:00"
+  "estimado_min": 2.5
  },
  "sherlock": {
   "estado": "fallo",
