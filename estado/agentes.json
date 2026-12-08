@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-08T05:04:33-06:00",
   "que": "revisando el PR #54 (chalan/2026-12-08-lector-heic)",
-  "fase": "2/4 revisando el código y las pruebas",
+  "fase": "3/4 veredicto y fusión",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48046055644",
   "duraciones": [
    1.7,
@@ -39,7 +39,7 @@
    2.2
   ],
   "estimado_min": 2.5,
-  "fase_desde": "2026-12-08T05:06:11-06:00"
+  "fase_desde": "2026-12-08T05:06:35-06:00"
  },
  "sherlock": {
   "estado": "fallo",
