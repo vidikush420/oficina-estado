@@ -21,12 +21,11 @@
   "estimado_min": 3.4
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-04T14:22:06-06:00",
-  "desde": "2026-12-04T14:19:28-06:00",
-  "que": "revisando el PR #29 (claude/resumen2026-pagadores)",
-  "resumen": "PR #29 → PASA, fusionado",
-  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/47417362559",
+  "estado": "trabajando",
+  "desde": "2026-12-07T19:37:23-06:00",
+  "que": "revisando el PR #46 (chalan/2026-12-07-lector-correcciones)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47964060792",
   "duraciones": [
    1.3,
    0.5,
