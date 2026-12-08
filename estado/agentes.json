@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-07T19:43:16-06:00",
-  "desde": "2026-12-07T19:40:36-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-07T19:44:05-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · conexión** — migración (solo agrega) con el resultado de la lectura por documento (tipo dete",
-  "resumen": "Lector · conexión listo en local, push 403 (sin escritura en siniestros-cajas); sin PR",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47964409370",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47964429132",
   "duraciones": [
    4.2,
    3.4,
