@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-07T20:19:59-06:00",
-  "desde": "2026-12-07T20:10:54-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-08T03:49:03-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · subir todo en un PDF** — la caja sube un solo PDF con el expediente completo; el lector lo s",
-  "resumen": "siniestros-cajas: «subir todo en un PDF» listo en rama local, sin PR: push 403 (claude[bot] sin escritura)",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47968527638",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48033159693",
   "duraciones": [
    2.7,
    0.4,
