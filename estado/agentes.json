@@ -21,12 +21,11 @@
   "estimado_min": 3.0
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-08T04:48:46-06:00",
-  "desde": "2026-12-08T04:46:32-06:00",
-  "que": "revisando el PR #53 (chalan/2026-12-08-despliegue-marca)",
-  "resumen": "PR #53 → NO PASA (toca workflows), no fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48042708744",
+  "estado": "trabajando",
+  "desde": "2026-12-08T05:04:33-06:00",
+  "que": "revisando el PR #54 (chalan/2026-12-08-lector-heic)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48046055644",
   "duraciones": [
    1.7,
    6.0,
