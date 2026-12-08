@@ -22,13 +22,12 @@
  },
  "aduana": {
   "estado": "termino",
-  "cuando": "2026-12-08T09:56:16-06:00",
+  "cuando": "2026-12-08T09:56:31-06:00",
   "desde": "2026-12-08T09:51:34-06:00",
   "que": "revisando el PR #61 (chalan/indicador-expediente)",
   "resumen": "PR #61 → OJO (cosmético), fusionado",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48098635272",
   "duraciones": [
-   2.0,
    2.2,
    2.5,
    2.5,
@@ -37,9 +36,10 @@
    4.3,
    3.9,
    2.1,
-   4.7
+   4.7,
+   5.0
   ],
-  "estimado_min": 2.8
+  "estimado_min": 3.2
  },
  "sherlock": {
   "estado": "fallo",
