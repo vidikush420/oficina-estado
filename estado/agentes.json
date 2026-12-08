@@ -21,12 +21,11 @@
   "estimado_min": 3.2
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-08T04:24:39-06:00",
-  "desde": "2026-12-08T04:23:59-06:00",
-  "que": "",
-  "resumen": "PR #50 → NO PASA (toca workflows), no fusionado",
-  "url": "",
+  "estado": "trabajando",
+  "desde": "2026-12-08T04:28:39-06:00",
+  "que": "revisando el PR #51 (chalan/2026-12-08-expediente-pdf)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48039786292",
   "duraciones": [
    2.2,
    3.1,
