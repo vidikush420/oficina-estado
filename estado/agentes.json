@@ -21,12 +21,11 @@
   "estimado_min": 3.1
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-08T06:26:54-06:00",
-  "desde": "2026-12-08T06:22:37-06:00",
-  "que": "revisando el PR #58 (chalan/2026-12-08-expediente-tramos)",
-  "resumen": "PR #58 → PASA, fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48058943670",
+  "estado": "trabajando",
+  "desde": "2026-12-08T06:50:59-06:00",
+  "que": "revisando el PR #59 (chalan/2026-12-08-sesion-storage)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48063815508",
   "duraciones": [
    0.7,
    4.9,
