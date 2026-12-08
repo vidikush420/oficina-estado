@@ -22,13 +22,12 @@
  },
  "aduana": {
   "estado": "termino",
-  "cuando": "2026-12-08T04:48:34-06:00",
+  "cuando": "2026-12-08T04:48:46-06:00",
   "desde": "2026-12-08T04:46:32-06:00",
   "que": "revisando el PR #53 (chalan/2026-12-08-despliegue-marca)",
   "resumen": "PR #53 → NO PASA (toca workflows), no fusionado",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48042708744",
   "duraciones": [
-   2.6,
    1.7,
    6.0,
    6.2,
@@ -37,7 +36,8 @@
    0.7,
    4.9,
    2.5,
-   2.0
+   2.0,
+   2.2
   ],
   "estimado_min": 2.5
  },
