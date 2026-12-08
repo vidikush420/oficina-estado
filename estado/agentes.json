@@ -1,11 +1,10 @@
 {
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-08T04:27:58-06:00",
-  "desde": "2026-12-08T04:25:57-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-08T04:50:02-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · subir todo en un PDF** — la caja sube un solo PDF con el expediente completo; el lector lo s",
-  "resumen": "siniestros-cajas: PR #51 ya cubre la tarea, sin trabajo nuevo",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48039538575",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48043562332",
   "duraciones": [
    3.4,
    2.5,
