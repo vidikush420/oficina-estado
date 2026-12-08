@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-08T08:45:23-06:00",
   "que": "revisando el PR #60 (chalan/recorrido-estable)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48085124287",
   "duraciones": [
    4.9,
@@ -38,7 +38,8 @@
    4.3,
    3.9
   ],
-  "estimado_min": 2.8
+  "estimado_min": 2.8,
+  "fase_desde": "2026-12-08T08:46:42-06:00"
  },
  "sherlock": {
   "estado": "fallo",
