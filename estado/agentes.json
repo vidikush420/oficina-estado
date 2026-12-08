@@ -21,13 +21,13 @@
   "estimado_min": 2.4
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-08T08:47:30-06:00",
   "desde": "2026-12-08T08:45:23-06:00",
   "que": "revisando el PR #60 (chalan/recorrido-estable)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #60 → PASA, fusionado",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48085124287",
   "duraciones": [
-   4.9,
    2.5,
    2.0,
    2.2,
@@ -36,10 +36,10 @@
    3.3,
    3.1,
    4.3,
-   3.9
+   3.9,
+   2.1
   ],
-  "estimado_min": 2.8,
-  "fase_desde": "2026-12-08T08:47:24-06:00"
+  "estimado_min": 2.5
  },
  "sherlock": {
   "estado": "fallo",
