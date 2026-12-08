@@ -21,13 +21,13 @@
   "estimado_min": 3.4
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-07T19:39:03-06:00",
   "desde": "2026-12-07T19:37:23-06:00",
   "que": "revisando el PR #46 (chalan/2026-12-07-lector-correcciones)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #46 siniestros-cajas → OJO — espera a Miguel, no fusionado",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/47964060792",
   "duraciones": [
-   1.3,
    0.5,
    2.2,
    2.3,
@@ -36,10 +36,10 @@
    2.2,
    3.1,
    3.4,
-   2.6
+   2.6,
+   1.7
   ],
-  "estimado_min": 2.2,
-  "fase_desde": "2026-12-07T19:38:55-06:00"
+  "estimado_min": 2.2
  },
  "sherlock": {
   "estado": "fallo",
