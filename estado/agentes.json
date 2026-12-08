@@ -3,7 +3,7 @@
   "estado": "trabajando",
   "desde": "2026-12-08T06:02:37-06:00",
   "que": "a mano: cola: - [ ] [producto] **Lector · subir todo en un PDF** — la caja sube un solo PDF con el expediente completo; el lector lo s",
-  "fase": "",
+  "fase": "1/5 leyendo el proyecto",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/48055478419",
   "duraciones": [
    3.7,
@@ -17,7 +17,8 @@
    1.1,
    4.5
   ],
-  "estimado_min": 2.9
+  "estimado_min": 2.9,
+  "fase_desde": "2026-12-08T06:05:54-06:00"
  },
  "aduana": {
   "estado": "termino",
