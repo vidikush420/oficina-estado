@@ -43,9 +43,9 @@
  },
  "sherlock": {
   "estado": "trabajando",
-  "desde": "2026-12-08T12:07:47-06:00",
-  "que": "veredicto de beta",
-  "fase": "5/5 cerrando la corrida",
+  "desde": "2026-12-09T00:00:41-06:00",
+  "que": "ronda de beta",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
@@ -59,8 +59,7 @@
    0.3,
    0.3
   ],
-  "estimado_min": 0.4,
-  "fase_desde": "2026-12-08T12:08:02-06:00"
+  "estimado_min": 0.4
  },
  "chalan-local": {
   "estado": "fallo",
