@@ -1,12 +1,12 @@
 {
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-14T14:27:37-06:00",
   "desde": "2026-12-14T14:10:07-06:00",
   "que": "a mano: cola: - [ ] **Nivel 2 en CI** — Que aduana.yml/chalan.yml corran NAVEGADOR=1 ./pruebas/correr.sh si el runner tiene Chromium (",
-  "fase": "1/5 leyendo el proyecto",
+  "resumen": "crm-cajas: sin PR, tarea de la cola toca workflows (no permitido a Chalán)",
   "url": "https://github.com/vidikush420/crm-cajas/actions/runs/49381192717",
   "duraciones": [
-   4.5,
    3.9,
    3.2,
    3.4,
@@ -15,10 +15,10 @@
    2.4,
    4.0,
    4.0,
-   1.8
+   1.8,
+   17.5
   ],
-  "estimado_min": 3.3,
-  "fase_desde": "2026-12-14T14:27:19-06:00"
+  "estimado_min": 3.3
  },
  "aduana": {
   "estado": "termino",
