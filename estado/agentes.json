@@ -21,12 +21,11 @@
   "estimado_min": 3.7
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-15T12:27:40-06:00",
-  "desde": "2026-12-15T12:26:39-06:00",
-  "que": "revisando el PR #31 (chalan/expedientesbeta)",
-  "resumen": "PR #31 → NO PASA (toca workflow), no fusionado",
-  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49614860604",
+  "estado": "trabajando",
+  "desde": "2026-12-15T12:29:09-06:00",
+  "que": "revisando el PR #32 (chalan/sistemas-expedientes-beta)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49615218820",
   "duraciones": [
    3.3,
    3.1,
