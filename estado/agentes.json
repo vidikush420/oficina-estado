@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-15T12:06:53-06:00",
   "que": "revisando el PR #30 (chalan/sistemas-siniestros-produccion)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49610775384",
   "duraciones": [
    2.5,
@@ -38,7 +38,8 @@
    5.0,
    5.0
   ],
-  "estimado_min": 3.6
+  "estimado_min": 3.6,
+  "fase_desde": "2026-12-15T12:07:19-06:00"
  },
  "sherlock": {
   "estado": "fallo",
