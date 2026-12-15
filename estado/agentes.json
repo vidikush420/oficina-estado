@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-15T12:29:09-06:00",
   "que": "revisando el PR #32 (chalan/sistemas-expedientes-beta)",
-  "fase": "1/4 leyendo el PR",
+  "fase": "2/4 revisando el código y las pruebas",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49615218820",
   "duraciones": [
    3.3,
@@ -39,7 +39,7 @@
    1.0
   ],
   "estimado_min": 3.6,
-  "fase_desde": "2026-12-15T12:29:41-06:00"
+  "fase_desde": "2026-12-15T12:29:46-06:00"
  },
  "sherlock": {
   "estado": "fallo",
