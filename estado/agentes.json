@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-15T13:17:42-06:00",
   "que": "revisando el PR #34 (chalan/expedientes-hospitales)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49625372243",
   "duraciones": [
    3.9,
@@ -38,7 +38,8 @@
    1.5,
    1.1
   ],
-  "estimado_min": 1.8
+  "estimado_min": 1.8,
+  "fase_desde": "2026-12-15T13:18:20-06:00"
  },
  "sherlock": {
   "estado": "fallo",
