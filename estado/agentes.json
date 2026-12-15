@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-15T12:56:07-06:00",
   "que": "revisando el PR #33 (chalan/expedientes-wallet)",
-  "fase": "1/4 leyendo el PR",
+  "fase": "2/4 revisando el código y las pruebas",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49620921143",
   "duraciones": [
    4.3,
@@ -39,7 +39,7 @@
    1.5
   ],
   "estimado_min": 3.0,
-  "fase_desde": "2026-12-15T12:56:28-06:00"
+  "fase_desde": "2026-12-15T12:56:33-06:00"
  },
  "sherlock": {
   "estado": "fallo",
