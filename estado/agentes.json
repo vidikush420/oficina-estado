@@ -21,12 +21,11 @@
   "estimado_min": 3.7
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-14T15:54:09-06:00",
-  "desde": "2026-12-14T15:49:07-06:00",
-  "que": "revisando el PR #62 (chalan/www-sin-www)",
-  "resumen": "PR #62 → OJO (cosmético), fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/49401289138",
+  "estado": "trabajando",
+  "desde": "2026-12-15T12:06:53-06:00",
+  "que": "revisando el PR #30 (chalan/sistemas-siniestros-produccion)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49610775384",
   "duraciones": [
    2.5,
    2.5,
