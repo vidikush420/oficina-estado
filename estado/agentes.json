@@ -21,13 +21,13 @@
   "estimado_min": 3.7
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-15T13:18:56-06:00",
   "desde": "2026-12-15T13:17:42-06:00",
   "que": "revisando el PR #34 (chalan/expedientes-hospitales)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #34 → PASA, fusionado",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/49625372243",
   "duraciones": [
-   3.9,
    2.1,
    4.7,
    5.0,
@@ -36,10 +36,10 @@
    1.0,
    1.2,
    1.5,
-   1.1
+   1.1,
+   1.2
   ],
-  "estimado_min": 1.8,
-  "fase_desde": "2026-12-15T13:18:51-06:00"
+  "estimado_min": 1.4
  },
  "sherlock": {
   "estado": "fallo",
