@@ -22,7 +22,7 @@
  },
  "aduana": {
   "estado": "fallo",
-  "cuando": "2026-12-17T12:12:01-06:00",
+  "cuando": "2026-12-17T12:16:02-06:00",
   "desde": "2026-12-15T13:17:42-06:00",
   "que": "revisando el PR #34 (chalan/expedientes-hospitales)",
   "resumen": "la corrida terminó con skipped (ver el enlace)",
