@@ -43,7 +43,7 @@
  },
  "sherlock": {
   "estado": "termino",
-  "cuando": "2026-12-19T14:09:35-06:00",
+  "cuando": "2026-12-19T16:32:53-06:00",
   "desde": "2026-12-19T12:09:15-06:00",
   "que": "veredicto de beta",
   "resumen": "esperando turno: Chalán local trabaja",
@@ -63,11 +63,10 @@
   "estimado_min": 34.2
  },
  "chalan-local": {
-  "estado": "fallo",
-  "cuando": "2026-12-19T15:41:05-06:00",
-  "desde": "2026-12-19T15:40:45-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-19T16:32:53-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac sin que antes decidas o hagas algo tú: aprobar los cambios de Bitácora que tocan los despliegues, o destrabar Thona y Sunday. No tienes que hacer nada",
+  "fase": "",
   "url": "",
   "duraciones": [
    5.0,
