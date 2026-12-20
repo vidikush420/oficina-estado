@@ -8,5 +8,14 @@
   "url": "",
   "duraciones": [],
   "estimado_min": null
+ },
+ "sherlock": {
+  "estado": "trabajando",
+  "desde": "2026-12-20T12:13:57-06:00",
+  "que": "veredicto de beta",
+  "fase": "",
+  "url": "",
+  "duraciones": [],
+  "estimado_min": null
  }
 }
