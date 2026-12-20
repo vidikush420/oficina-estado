@@ -13,9 +13,10 @@
   "estado": "trabajando",
   "desde": "2026-12-20T12:13:57-06:00",
   "que": "veredicto de beta",
-  "fase": "",
+  "fase": "1/5 arrancando el agente",
   "url": "",
   "duraciones": [],
-  "estimado_min": null
+  "estimado_min": null,
+  "fase_desde": "2026-12-20T12:38:08-06:00"
  }
 }
