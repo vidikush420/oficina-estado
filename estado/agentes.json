@@ -42,14 +42,13 @@
   "estimado_min": 1.4
  },
  "sherlock": {
-  "estado": "fallo",
-  "cuando": "2026-12-20T09:41:01-06:00",
+  "estado": "termino",
+  "cuando": "2026-12-20T10:07:02-06:00",
   "desde": "2026-12-20T08:08:08-06:00",
   "que": "veredicto de beta",
-  "resumen": "e1e1f545381d09cb528c46a16fb5e661a1293a17 incompleto",
+  "resumen": "esperando turno: Chalán local trabaja",
   "url": "",
   "duraciones": [
-   115.3,
    1.0,
    45.4,
    23.1,
@@ -58,7 +57,8 @@
    104.2,
    161.1,
    195.3,
-   92.9
+   92.9,
+   118.9
   ],
   "estimado_min": 98.6
  },
@@ -103,5 +103,7 @@
    10.8
   ],
   "estimado_min": 7.5
+ }
+}": 7.5
  }
 }
