@@ -13,10 +13,10 @@
   "estado": "trabajando",
   "desde": "2026-12-20T12:13:57-06:00",
   "que": "veredicto de beta",
-  "fase": "1/5 arrancando el agente",
+  "fase": "5/5 cerrando la corrida",
   "url": "",
   "duraciones": [],
   "estimado_min": null,
-  "fase_desde": "2026-12-20T12:38:08-06:00"
+  "fase_desde": "2026-12-20T12:48:17-06:00"
  }
 }
