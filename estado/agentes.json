@@ -40,5 +40,14 @@
    0.8
   ],
   "estimado_min": 93.5
+ },
+ "aduana": {
+  "estado": "trabajando",
+  "desde": "2026-12-21T16:20:53-06:00",
+  "que": "revisando el PR #63 (chalan/nombre-regresar-arrastrar)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50913164765",
+  "duraciones": [],
+  "estimado_min": null
  }
 }
