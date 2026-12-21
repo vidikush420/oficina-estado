@@ -54,13 +54,15 @@
   "estimado_min": 1.5
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-21T16:43:53-06:00",
   "desde": "2026-12-21T16:43:09-06:00",
   "que": "a mano: cola: - [ ] [producto] **Despliegue que no puede tumbar la página** — el 14/12 el espejo por FTP borró index.html y falló al s",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "Sin PR: la tarea de despliegue exige cambiar un workflow (solo Miguel/Claude de sesión)",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50916522362",
-  "duraciones": [],
-  "estimado_min": null,
-  "fase_desde": "2026-12-21T16:43:50-06:00"
+  "duraciones": [
+   0.7
+  ],
+  "estimado_min": 0.7
  }
 }
