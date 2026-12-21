@@ -52,5 +52,14 @@
    1.5
   ],
   "estimado_min": 1.5
+ },
+ "chalan": {
+  "estado": "trabajando",
+  "desde": "2026-12-21T16:43:09-06:00",
+  "que": "a mano: cola: - [ ] [producto] **Despliegue que no puede tumbar la página** — el 14/12 el espejo por FTP borró index.html y falló al s",
+  "fase": "",
+  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50916522362",
+  "duraciones": [],
+  "estimado_min": null
  }
 }
