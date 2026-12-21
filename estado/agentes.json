@@ -15,7 +15,7 @@
  },
  "sherlock": {
   "estado": "fallo",
-  "cuando": "2026-12-21T09:05:14-06:00",
+  "cuando": "2026-12-21T09:21:37-06:00",
   "desde": "2026-12-21T08:15:42-06:00",
   "que": "veredicto de beta",
   "resumen": "e1e1f545381d09cb528c46a16fb5e661a1293a17 incompleto",
@@ -26,8 +26,9 @@
    115.5,
    152.7,
    122.0,
-   49.5
+   49.5,
+   65.9
   ],
-  "estimado_min": 93.5
+  "estimado_min": 71.5
  }
 }
