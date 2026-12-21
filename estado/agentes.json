@@ -57,10 +57,10 @@
   "estado": "trabajando",
   "desde": "2026-12-21T16:43:09-06:00",
   "que": "a mano: cola: - [ ] [producto] **Despliegue que no puede tumbar la página** — el 14/12 el espejo por FTP borró index.html y falló al s",
-  "fase": "1/5 leyendo el proyecto",
+  "fase": "5/5 registrando en la oficina",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50916522362",
   "duraciones": [],
   "estimado_min": null,
-  "fase_desde": "2026-12-21T16:43:37-06:00"
+  "fase_desde": "2026-12-21T16:43:50-06:00"
  }
 }
