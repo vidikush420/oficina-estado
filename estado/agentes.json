@@ -45,9 +45,10 @@
   "estado": "trabajando",
   "desde": "2026-12-21T16:20:53-06:00",
   "que": "revisando el PR #63 (chalan/nombre-regresar-arrastrar)",
-  "fase": "",
+  "fase": "1/4 leyendo el PR",
   "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50913164765",
   "duraciones": [],
-  "estimado_min": null
+  "estimado_min": null,
+  "fase_desde": "2026-12-21T16:21:33-06:00"
  }
 }
