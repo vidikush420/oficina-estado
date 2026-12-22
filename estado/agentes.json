@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-21T20:08:07-06:00",
   "que": "veredicto de beta",
-  "fase": "1/5 arrancando el agente",
+  "fase": "5/5 cerrando la corrida",
   "url": "",
   "duraciones": [
    71.5,
@@ -39,7 +39,7 @@
    0.8
   ],
   "estimado_min": 93.5,
-  "fase_desde": "2026-12-21T20:19:53-06:00"
+  "fase_desde": "2026-12-21T20:20:10-06:00"
  },
  "aduana": {
   "estado": "termino",
