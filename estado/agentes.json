@@ -42,12 +42,11 @@
   "estimado_min": 0.8
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-21T16:22:24-06:00",
-  "desde": "2026-12-21T16:20:53-06:00",
-  "que": "revisando el PR #63 (chalan/nombre-regresar-arrastrar)",
-  "resumen": "PR #63 → PASA, fusionado",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50913164765",
+  "estado": "trabajando",
+  "desde": "2026-12-23T12:53:36-06:00",
+  "que": "revisando el PR #35 (chalan/cotizador-y-orvi)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/51411944364",
   "duraciones": [
    1.5
   ],
