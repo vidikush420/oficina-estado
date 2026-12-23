@@ -42,16 +42,17 @@
   "estimado_min": 0.8
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-23T12:55:41-06:00",
   "desde": "2026-12-23T12:53:36-06:00",
   "que": "revisando el PR #35 (chalan/cotizador-y-orvi)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #35 → PASA, ya estaba fusionado",
   "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/51411944364",
   "duraciones": [
-   1.5
+   1.5,
+   2.1
   ],
-  "estimado_min": 1.5,
-  "fase_desde": "2026-12-23T12:55:35-06:00"
+  "estimado_min": 1.8
  },
  "chalan": {
   "estado": "termino",
