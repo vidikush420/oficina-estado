@@ -54,15 +54,16 @@
   "estimado_min": 1.8
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-23T14:27:01-06:00",
   "desde": "2026-12-23T14:23:55-06:00",
   "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "docs/acceso.md listo en rama local, push 403 sin permiso de escritura en cotizador-gmm",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/51429936973",
   "duraciones": [
-   0.7
+   0.7,
+   3.1
   ],
-  "estimado_min": 0.7,
-  "fase_desde": "2026-12-23T14:26:53-06:00"
+  "estimado_min": 1.9
  }
 }
