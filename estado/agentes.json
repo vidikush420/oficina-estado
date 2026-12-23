@@ -55,12 +55,11 @@
   "estimado_min": 1.8
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-21T16:43:53-06:00",
-  "desde": "2026-12-21T16:43:09-06:00",
-  "que": "a mano: cola: - [ ] [producto] **Despliegue que no puede tumbar la página** — el 14/12 el espejo por FTP borró index.html y falló al s",
-  "resumen": "Sin PR: la tarea de despliegue exige cambiar un workflow (solo Miguel/Claude de sesión)",
-  "url": "https://github.com/vidikush420/siniestros-cajas/actions/runs/50916522362",
+  "estado": "trabajando",
+  "desde": "2026-12-23T14:23:55-06:00",
+  "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/51429936973",
   "duraciones": [
    0.7
   ],
