@@ -58,12 +58,12 @@
   "estado": "trabajando",
   "desde": "2026-12-23T14:23:55-06:00",
   "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
-  "fase": "1/5 leyendo el proyecto",
+  "fase": "2/5 haciendo el cambio",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/51429936973",
   "duraciones": [
    0.7
   ],
   "estimado_min": 0.7,
-  "fase_desde": "2026-12-23T14:25:29-06:00"
+  "fase_desde": "2026-12-23T14:25:36-06:00"
  }
 }
