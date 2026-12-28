@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T17:13:44-06:00",
-  "desde": "2026-12-28T17:09:17-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T17:48:36-06:00",
   "que": "corrida programada",
-  "resumen": "No había trabajo nuevo que solo se pudiera hacer en la Mac. Encontré una propuesta mía de noviembre (lectura de documentos con IA en Siniestros) que ya había sido reemplazada por una versión mejor, y",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
