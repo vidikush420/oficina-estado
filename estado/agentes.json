@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T17:55:05-06:00",
   "desde": "2026-12-28T17:52:59-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 4/4 abriendo el PR",
+  "resumen": "Revisé la tarea pendiente de la Bitácora (que beta se quedaba en la versión vieja). Ya se resolvió sola: beta tiene la versión 63 desde el 3 de diciembre. Solo marqué la tarea como cerrada en una nota",
   "url": "",
   "duraciones": [
-   0.3,
    0.3,
    1.5,
    0.3,
@@ -15,10 +15,10 @@
    5.6,
    2.0,
    4.5,
-   2.3
+   2.3,
+   2.1
   ],
-  "estimado_min": 0.9,
-  "fase_desde": "2026-12-28T17:54:38-06:00"
+  "estimado_min": 1.8
  },
  "sherlock": {
   "estado": "termino",
