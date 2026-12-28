@@ -56,16 +56,17 @@
   "estimado_min": 1.5
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-28T17:39:50-06:00",
   "desde": "2026-12-28T17:37:59-06:00",
   "que": "a mano: cola: - [ ] [producto] docs/modelo.md: tablas, campos, tipos, permisos por rol y reglas del servidor (CLAUDE.md §4 y §5), con",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "orvi: docs/modelo.md listo en local pero push 403 (sin permiso de escritura); sin PR",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52409873697",
   "duraciones": [
    0.7,
-   3.1
+   3.1,
+   1.9
   ],
-  "estimado_min": 1.9,
-  "fase_desde": "2026-12-28T17:39:47-06:00"
+  "estimado_min": 1.9
  }
 }
