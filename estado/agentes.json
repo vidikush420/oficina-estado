@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T15:20:30-06:00",
   "desde": "2026-12-28T15:14:52-06:00",
   "que": "corrida programada",
-  "fase": "Sistemas-vidal: 1/4 leyendo el proyecto",
+  "resumen": "La página de sistemas no se actualiza porque el programa que sube archivos no logra ni llamar a la puerta del hosting: el nombre que usa ahora pasa por Cloudflare, que no deja pasar ese tipo de conexi",
   "url": "",
   "duraciones": [
-   0.3,
    0.3,
    0.3,
    0.3,
@@ -15,10 +15,10 @@
    1.5,
    0.3,
    0.3,
-   0.3
+   0.3,
+   5.6
   ],
-  "estimado_min": 0.3,
-  "fase_desde": "2026-12-28T15:15:46-06:00"
+  "estimado_min": 0.3
  },
  "sherlock": {
   "estado": "fallo",
