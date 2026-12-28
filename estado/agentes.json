@@ -3,7 +3,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T17:48:36-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
+  "fase": "Bitácora: 3/4 corriendo pruebas",
   "url": "",
   "duraciones": [
    0.3,
@@ -18,7 +18,7 @@
    4.5
   ],
   "estimado_min": 0.3,
-  "fase_desde": "2026-12-28T17:49:25-06:00"
+  "fase_desde": "2026-12-28T17:49:46-06:00"
  },
  "sherlock": {
   "estado": "termino",
