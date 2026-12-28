@@ -56,12 +56,11 @@
   "estimado_min": 1.5
  },
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-23T14:27:01-06:00",
-  "desde": "2026-12-23T14:23:55-06:00",
-  "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
-  "resumen": "docs/acceso.md listo en rama local, push 403 sin permiso de escritura en cotizador-gmm",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/51429936973",
+  "estado": "trabajando",
+  "desde": "2026-12-28T17:37:59-06:00",
+  "que": "a mano: cola: - [ ] [producto] docs/modelo.md: tablas, campos, tipos, permisos por rol y reglas del servidor (CLAUDE.md §4 y §5), con",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52409873697",
   "duraciones": [
    0.7,
    3.1
