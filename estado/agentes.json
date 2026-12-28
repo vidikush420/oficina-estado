@@ -61,7 +61,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T17:58:49-06:00",
   "que": "a mano: sin texto",
-  "fase": "",
+  "fase": "1/5 leyendo el proyecto",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52412445171",
   "duraciones": [
    0.7,
@@ -70,6 +70,7 @@
    1.9,
    2.1
   ],
-  "estimado_min": 1.9
+  "estimado_min": 1.9,
+  "fase_desde": "2026-12-28T17:59:21-06:00"
  }
 }
