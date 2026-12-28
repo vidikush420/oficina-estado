@@ -42,17 +42,18 @@
   "estimado_min": 0.8
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T16:27:34-06:00",
   "desde": "2026-12-28T16:26:38-06:00",
   "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
-  "fase": "2/4 revisando el código y las pruebas",
+  "resumen": "PR #95 → NO PASA (toca workflows; ya revisado en este head), no fusionado",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52398836557",
   "duraciones": [
    1.5,
-   2.1
+   2.1,
+   0.9
   ],
-  "estimado_min": 1.8,
-  "fase_desde": "2026-12-28T16:27:22-06:00"
+  "estimado_min": 1.5
  },
  "chalan": {
   "estado": "fallo",
