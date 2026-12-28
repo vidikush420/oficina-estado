@@ -57,16 +57,17 @@
  },
  "chalan": {
   "estado": "fallo",
-  "cuando": "2026-12-28T17:58:00-06:00",
+  "cuando": "2026-12-28T17:58:07-06:00",
   "desde": "2026-12-28T17:56:03-06:00",
   "que": "a mano: sin texto",
   "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52412445171",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52412448757",
   "duraciones": [
    0.7,
    3.1,
    1.9,
-   1.9
+   1.9,
+   2.1
   ],
   "estimado_min": 1.9
  }
