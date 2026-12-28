@@ -43,10 +43,10 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-28T17:47:15-06:00",
+  "desde": "2026-12-28T17:47:18-06:00",
   "que": "revisando el PR #1 (claude/sin-llavero-403)",
   "fase": "",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52411223525",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52411231422",
   "duraciones": [
    1.5,
    2.1,
