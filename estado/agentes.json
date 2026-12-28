@@ -43,10 +43,10 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-28T17:47:18-06:00",
-  "que": "revisando el PR #1 (claude/sin-llavero-403)",
+  "desde": "2026-12-28T17:54:57-06:00",
+  "que": "revisando el PR #88 (chalan-local/2026-11-12-beta-v62-timeout)",
   "fase": "",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52411231422",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52411714416",
   "duraciones": [
    1.5,
    2.1,
