@@ -42,12 +42,11 @@
   "estimado_min": 0.8
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-23T12:55:41-06:00",
-  "desde": "2026-12-23T12:53:36-06:00",
-  "que": "revisando el PR #35 (chalan/cotizador-y-orvi)",
-  "resumen": "PR #35 → PASA, ya estaba fusionado",
-  "url": "https://github.com/vidikush420/sistemas-vidal/actions/runs/51411944364",
+  "estado": "trabajando",
+  "desde": "2026-12-28T16:26:38-06:00",
+  "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52398836557",
   "duraciones": [
    1.5,
    2.1
