@@ -42,12 +42,11 @@
   "fase_desde": "2026-12-28T17:59:27-06:00"
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-28T17:58:57-06:00",
-  "desde": "2026-12-28T17:56:11-06:00",
-  "que": "revisando el PR #96 (chalan-local/2026-12-03-permiso-escritura-estado)",
-  "resumen": "PR #96 → ya revisado en este head (1c5bba4), sin acción",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52412283809",
+  "estado": "trabajando",
+  "desde": "2026-12-28T17:59:30-06:00",
+  "que": "revisando el PR #99 (chalan-local/2026-12-28-matriz-reintento-android)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52412324689",
   "duraciones": [
    1.5,
    2.1,
