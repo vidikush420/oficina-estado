@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T17:50:54-06:00",
-  "desde": "2026-12-28T17:48:36-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T17:52:59-06:00",
   "que": "corrida programada",
-  "resumen": "Dos propuestas mías de la Bitácora se habían quedado atoradas porque otras cosas cambiaron mientras esperaban. Las puse al día y ya se pueden aprobar. La de permisos del despliegue a producción la tie",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
