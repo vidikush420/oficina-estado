@@ -42,18 +42,20 @@
   "fase_desde": "2026-12-28T17:58:53-06:00"
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T17:58:57-06:00",
   "desde": "2026-12-28T17:56:11-06:00",
   "que": "revisando el PR #96 (chalan-local/2026-12-03-permiso-escritura-estado)",
-  "fase": "",
+  "resumen": "PR #96 → ya revisado en este head (1c5bba4), sin acción",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52412283809",
   "duraciones": [
    1.5,
    2.1,
    0.9,
-   0.8
+   0.8,
+   2.8
   ],
-  "estimado_min": 1.2
+  "estimado_min": 1.5
  },
  "chalan": {
   "estado": "trabajando",
