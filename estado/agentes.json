@@ -62,12 +62,11 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:49:42-06:00",
-  "desde": "2026-12-28T20:45:52-06:00",
-  "que": "a mano: cola: - [ ] [producto] Completar backend/: acción corteCaja (docs/modelo.md §5) y anotar entrada y salida en el historial; ade",
-  "resumen": "orvi: PR #7 abierto (corteCaja, historial de entrada/salida, permisos al momento)",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52431891813",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:55:27-06:00",
+  "que": "PR #7 devuelto por Aduana",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52436552853",
   "duraciones": [
    1.3,
    1.7,
