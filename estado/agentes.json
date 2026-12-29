@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-29T03:15:33-06:00",
-  "desde": "2026-12-29T02:30:33-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-29T08:10:43-06:00",
   "que": "corrida programada",
-  "resumen": "Revisé otra vez todos los proyectos y no hay nada que solo la Mac pueda hacer ahora. Lo pendiente depende de ti (publicar el backend del Cotizador, capturas y claves de Thona, la nube naranja de Cloud",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.3,
