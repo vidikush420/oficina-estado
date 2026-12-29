@@ -63,7 +63,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:09:48-06:00",
   "que": "a mano: cola: - [ ] [producto] Backend nuevo e independiente en backend/ (Apps Script, mismo patrón que resumen2026 de sistemas-vidal)",
-  "fase": "5/5 registrando en la oficina",
+  "fase": "2/5 haciendo el cambio",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52414414527",
   "duraciones": [
    0.7,
@@ -78,6 +78,6 @@
    1.1
   ],
   "estimado_min": 1.8,
-  "fase_desde": "2026-12-28T18:10:26-06:00"
+  "fase_desde": "2026-12-28T18:10:32-06:00"
  }
 }
