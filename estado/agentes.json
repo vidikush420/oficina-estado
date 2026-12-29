@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T23:30:56-06:00",
   "que": "ronda de beta",
-  "fase": "",
+  "fase": "1/5 arrancando el agente",
   "url": "",
   "duraciones": [
    0.9,
@@ -38,7 +38,8 @@
    1.4,
    1.1
   ],
-  "estimado_min": 1.0
+  "estimado_min": 1.0,
+  "fase_desde": "2026-12-28T23:31:09-06:00"
  },
  "aduana": {
   "estado": "trabajando",
