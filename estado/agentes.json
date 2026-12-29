@@ -60,7 +60,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:01:16-06:00",
   "que": "a mano: sin texto",
-  "fase": "",
+  "fase": "1/5 leyendo el proyecto",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52412448757",
   "duraciones": [
    0.7,
@@ -70,6 +70,7 @@
    2.1,
    1.7
   ],
-  "estimado_min": 1.9
+  "estimado_min": 1.9,
+  "fase_desde": "2026-12-28T18:02:05-06:00"
  }
 }
