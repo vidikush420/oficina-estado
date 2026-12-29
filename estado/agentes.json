@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "fallo",
-  "cuando": "2026-12-28T17:59:58-06:00",
-  "desde": "2026-12-28T17:59:30-06:00",
-  "que": "revisando el PR #99 (chalan-local/2026-12-28-matriz-reintento-android)",
-  "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52412324689",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:01:02-06:00",
+  "que": "revisando el PR #2 (chalan/2026-12-28-modelo-datos)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52413107506",
   "duraciones": [
    1.5,
    2.1,
