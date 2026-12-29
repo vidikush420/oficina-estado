@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "fallo",
-  "cuando": "2026-12-28T20:44:17-06:00",
-  "desde": "2026-12-28T20:33:30-06:00",
-  "que": "revisando el PR #7 (chalan/2026-12-28-librerias-locales)",
-  "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433903058",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:50:11-06:00",
+  "que": "revisando el PR #7 (chalan/2026-12-28-corte-caja)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52436071883",
   "duraciones": [
    2.1,
    0.9,
