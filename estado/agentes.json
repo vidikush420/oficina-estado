@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:10:58-06:00",
-  "desde": "2026-12-28T18:07:37-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:12:52-06:00",
   "que": "corrida programada",
-  "resumen": "Un cambio que ya estaba listo para que el sistema de publicación pueda anotar su resultado se había quedado trabado por un choque de notas con la versión más nueva. Lo acomodé y las pruebas pasan. Fal",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
