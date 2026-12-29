@@ -64,7 +64,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:42:13-06:00",
   "que": "a mano: cola: - [ ] [producto] Respaldo diario automático de la hoja a una carpeta de Drive (se conservan 30) y función de importar el",
-  "fase": "4/5 abriendo el PR",
+  "fase": "5/5 registrando en la oficina",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52418988210",
   "duraciones": [
    1.7,
@@ -79,6 +79,6 @@
    7.0
   ],
   "estimado_min": 1.2,
-  "fase_desde": "2026-12-28T18:45:30-06:00"
+  "fase_desde": "2026-12-28T18:45:39-06:00"
  }
 }
