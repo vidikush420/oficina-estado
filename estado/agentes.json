@@ -58,10 +58,11 @@
   "estimado_min": 1.2
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T18:02:54-06:00",
   "desde": "2026-12-28T18:02:51-06:00",
   "que": "a mano: cola: - [ ] [producto] Login en backend/ (Apps Script independiente): entrar, yo, salir, según CLAUDE.md §3. Lista de permitid",
-  "fase": "",
+  "resumen": "PR #2 en cotizador-gmm: bloqueo anotado (sin acceso a la Bitácora)",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52413413745",
   "duraciones": [
    0.7,
@@ -69,7 +70,8 @@
    1.9,
    1.9,
    2.1,
-   1.7
+   1.7,
+   0.1
   ],
   "estimado_min": 1.9
  }
