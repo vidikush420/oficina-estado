@@ -61,12 +61,11 @@
   "estimado_min": 0.9
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:17:15-06:00",
-  "desde": "2026-12-28T18:16:29-06:00",
-  "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
-  "resumen": "cotizador-gmm: sin cambios; falta app/ con el código del artifact, sin PR",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52415398461",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:31:14-06:00",
+  "que": "a mano: cola: - [ ] [producto] Reglas en el servidor: autorizaciones, historial, semanas cerradas y permisos por rol (CLAUDE.md §5), c",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52417457425",
   "duraciones": [
    2.1,
    1.7,
