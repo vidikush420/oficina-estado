@@ -61,7 +61,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:07:54-06:00",
   "que": "a mano: cola: - [ ] [producto] Base de datos en backend/: la hoja se crea sola la primera vez y su ID queda en las propiedades del scr",
-  "fase": "1/5 leyendo el proyecto",
+  "fase": "2/5 haciendo el cambio",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52414152969",
   "duraciones": [
    0.7,
@@ -76,6 +76,6 @@
    1.1
   ],
   "estimado_min": 1.8,
-  "fase_desde": "2026-12-28T18:08:23-06:00"
+  "fase_desde": "2026-12-28T18:08:32-06:00"
  }
 }
