@@ -66,7 +66,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T20:45:52-06:00",
   "que": "a mano: cola: - [ ] [producto] Completar backend/: acción corteCaja (docs/modelo.md §5) y anotar entrada y salida en el historial; ade",
-  "fase": "3/5 corriendo pruebas",
+  "fase": "4/5 abriendo el PR",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52431891813",
   "duraciones": [
    0.8,
@@ -81,6 +81,6 @@
    9.5
   ],
   "estimado_min": 2.8,
-  "fase_desde": "2026-12-28T20:49:15-06:00"
+  "fase_desde": "2026-12-28T20:49:25-06:00"
  }
 }
