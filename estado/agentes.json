@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:15:11-06:00",
-  "desde": "2026-12-28T18:12:52-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:16:35-06:00",
   "que": "corrida programada",
-  "resumen": "Un cambio que ya había preparado para que GitHub deje de llenarse de archivos viejos se había quedado desactualizado frente al proyecto. Lo puse al día y ya se puede aprobar. Tienes que aprobarlo tú p",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
