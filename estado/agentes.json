@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T18:10:58-06:00",
   "desde": "2026-12-28T18:07:37-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 4/4 abriendo el PR",
+  "resumen": "Un cambio que ya estaba listo para que el sistema de publicación pueda anotar su resultado se había quedado trabado por un choque de notas con la versión más nueva. Lo acomodé y las pruebas pasan. Fal",
   "url": "",
   "duraciones": [
-   0.3,
    0.3,
    0.3,
    5.6,
@@ -15,10 +15,10 @@
    2.3,
    2.1,
    1.2,
-   1.2
+   1.2,
+   3.4
   ],
-  "estimado_min": 1.6,
-  "fase_desde": "2026-12-28T18:10:24-06:00"
+  "estimado_min": 2.0
  },
  "sherlock": {
   "estado": "termino",
