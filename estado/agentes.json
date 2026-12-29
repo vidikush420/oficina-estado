@@ -65,7 +65,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T20:21:58-06:00",
   "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
-  "fase": "2/5 haciendo el cambio",
+  "fase": "3/5 corriendo pruebas",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52432410309",
   "duraciones": [
    2.0,
@@ -80,6 +80,6 @@
    2.4
   ],
   "estimado_min": 1.5,
-  "fase_desde": "2026-12-28T20:24:10-06:00"
+  "fase_desde": "2026-12-28T20:25:01-06:00"
  }
 }
