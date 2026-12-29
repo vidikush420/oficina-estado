@@ -63,12 +63,11 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-28T20:45:24-06:00",
-  "desde": "2026-12-28T20:35:52-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:45:52-06:00",
   "que": "a mano: cola: - [ ] [producto] Completar backend/: acción corteCaja (docs/modelo.md §5) y anotar entrada y salida en el historial; ade",
-  "resumen": "la corrida terminó con failure (ver el enlace)",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52434202150",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52431891813",
   "duraciones": [
    0.8,
    1.3,
