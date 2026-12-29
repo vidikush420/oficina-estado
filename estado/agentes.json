@@ -75,8 +75,8 @@
    1.1,
    0.8
   ],
-  "fase": "3/5 corriendo pruebas",
-  "fase_desde": "2026-12-28T18:11:45-06:00",
+  "fase": "4/5 abriendo el PR",
+  "fase_desde": "2026-12-28T18:12:35-06:00",
   "estimado_min": 1.8
  }
 }
