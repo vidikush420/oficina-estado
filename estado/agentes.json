@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T18:15:11-06:00",
   "desde": "2026-12-28T18:12:52-06:00",
   "que": "corrida programada",
-  "fase": "Bitácora: 1/4 leyendo el proyecto",
+  "resumen": "Un cambio que ya había preparado para que GitHub deje de llenarse de archivos viejos se había quedado desactualizado frente al proyecto. Lo puse al día y ya se puede aprobar. Tienes que aprobarlo tú p",
   "url": "",
   "duraciones": [
-   0.3,
    0.3,
    5.6,
    2.0,
@@ -15,10 +15,10 @@
    2.1,
    1.2,
    1.2,
-   3.4
+   3.4,
+   2.3
   ],
-  "estimado_min": 2.0,
-  "fase_desde": "2026-12-28T18:14:11-06:00"
+  "estimado_min": 2.2
  },
  "sherlock": {
   "estado": "termino",
