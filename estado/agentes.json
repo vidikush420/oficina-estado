@@ -42,13 +42,13 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T21:12:11-06:00",
   "desde": "2026-12-28T21:10:27-06:00",
   "que": "revisando el PR #8 (claude/logo-entrada)",
-  "fase": "4/4 registrando en la oficina",
+  "resumen": "PR #8 cotizador-gmm → PASA, fusionado",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52438809206",
   "duraciones": [
-   2.1,
    0.9,
    0.8,
    2.8,
@@ -57,10 +57,10 @@
    0.7,
    0.7,
    3.2,
-   10.8
+   10.8,
+   1.7
   ],
-  "estimado_min": 1.1,
-  "fase_desde": "2026-12-28T21:11:56-06:00"
+  "estimado_min": 1.1
  },
  "chalan": {
   "estado": "trabajando",
