@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T18:02:23-06:00",
   "desde": "2026-12-28T18:01:08-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Revisé todos los proyectos y no hay nada que solo se pueda hacer en la Mac y que yo pueda hacer sola. Lo que queda en la Mac depende de ti: accesos del portal de Thona, el proyecto real de Supabase y",
   "url": "",
   "duraciones": [
-   0.3,
    1.5,
    0.3,
    0.3,
@@ -15,7 +15,8 @@
    2.0,
    4.5,
    2.3,
-   2.1
+   2.1,
+   1.2
   ],
   "estimado_min": 1.8
  },
