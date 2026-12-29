@@ -43,10 +43,10 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-28T20:50:11-06:00",
-  "que": "revisando el PR #7 (chalan/2026-12-28-corte-caja)",
+  "desde": "2026-12-28T21:10:27-06:00",
+  "que": "revisando el PR #8 (claude/logo-entrada)",
   "fase": "",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52436071883",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52438809206",
   "duraciones": [
    2.1,
    0.9,
