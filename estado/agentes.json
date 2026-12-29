@@ -44,7 +44,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:07:31-06:00",
   "que": "revisando el PR #3 (chalan/2026-12-28-docs-acceso)",
-  "fase": "2/4 revisando el código y las pruebas",
+  "fase": "3/4 veredicto y fusión",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52414133855",
   "duraciones": [
    1.5,
@@ -55,7 +55,7 @@
    0.5
   ],
   "estimado_min": 1.2,
-  "fase_desde": "2026-12-28T18:08:15-06:00"
+  "fase_desde": "2026-12-28T18:08:26-06:00"
  },
  "chalan": {
   "estado": "trabajando",
