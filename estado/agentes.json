@@ -57,12 +57,11 @@
   "estimado_min": 1.2
  },
  "chalan": {
-  "estado": "fallo",
-  "cuando": "2026-12-28T18:06:32-06:00",
-  "desde": "2026-12-28T18:05:23-06:00",
-  "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
-  "resumen": "cotizador-gmm: docs/acceso.md bloqueado, sin lectura de bitacora-webapp (404)",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52413772977",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:07:54-06:00",
+  "que": "a mano: cola: - [ ] [producto] Base de datos en backend/: la hoja se crea sola la primera vez y su ID queda en las propiedades del scr",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52414152969",
   "duraciones": [
    0.7,
    3.1,
