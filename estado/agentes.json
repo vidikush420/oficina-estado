@@ -62,12 +62,11 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:52:13-06:00",
-  "desde": "2026-12-28T18:49:49-06:00",
-  "que": "a mano: cola: - [ ] [producto] Con la pantalla ya en app/: cambiar solo conecta(), escribir() y api() para que hablen con el backend;",
-  "resumen": "orvi: sin PR, falta app/ (la pantalla de Gera)",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52420013522",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:21:58-06:00",
+  "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52432410309",
   "duraciones": [
    2.0,
    1.0,
