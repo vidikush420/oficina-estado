@@ -63,13 +63,13 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T20:25:36-06:00",
   "desde": "2026-12-28T20:21:58-06:00",
   "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "PR #6 abierto: app/ ya no usa window.claude (adaptador servicios.js + pantalla de entrada)",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52432410309",
   "duraciones": [
-   2.0,
    1.0,
    1.1,
    0.8,
@@ -78,9 +78,9 @@
    0.8,
    7.0,
    3.6,
-   2.4
+   2.4,
+   3.6
   ],
-  "estimado_min": 1.5,
-  "fase_desde": "2026-12-28T20:25:27-06:00"
+  "estimado_min": 1.5
  }
 }
