@@ -62,12 +62,11 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:25:36-06:00",
-  "desde": "2026-12-28T20:21:58-06:00",
-  "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
-  "resumen": "PR #6 abierto: app/ ya no usa window.claude (adaptador servicios.js + pantalla de entrada)",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52432410309",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:29:44-06:00",
+  "que": "a mano: cola: - [ ] [producto] Copias locales de las librerías que hoy se bajan de internet (SheetJS, pdf.js, JSZip, PptxGenJS, jsPDF)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433430130",
   "duraciones": [
    1.0,
    1.1,
