@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:21:00-06:00",
-  "desde": "2026-12-28T18:19:42-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T19:15:04-06:00",
   "que": "corrida programada",
-  "resumen": "No hay nada que yo pueda hacer sola en la Mac ahora: lo pendiente depende de ti (llaves, accesos, aprobar dos cambios y poner el DNS en «solo DNS» en Cloudflare). No cambié nada.",
+  "fase": "",
   "url": "",
   "duraciones": [
    2.0,
