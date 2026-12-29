@@ -61,7 +61,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:01:16-06:00",
   "que": "a mano: sin texto",
-  "fase": "4/5 abriendo el PR",
+  "fase": "5/5 registrando en la oficina",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52412448757",
   "duraciones": [
    0.7,
@@ -72,6 +72,6 @@
    1.7
   ],
   "estimado_min": 1.9,
-  "fase_desde": "2026-12-28T18:02:37-06:00"
+  "fase_desde": "2026-12-28T18:02:46-06:00"
  }
 }
