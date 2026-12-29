@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-29T17:47:21-06:00",
   "desde": "2026-12-29T16:17:56-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que solo la Mac pudiera hacer: lo pendiente depende de ti (backend del Cotizador, datos de Thona, aprobar los PR #95 y #96 de la Bitácora). No tienes que hacer nada nuevo por esta co",
   "url": "",
   "duraciones": [
-   1.6,
    0.8,
    1.3,
    1.4,
@@ -15,9 +15,10 @@
    2.1,
    45.0,
    97.3,
-   56.2
+   56.2,
+   89.4
   ],
-  "estimado_min": 1.5
+  "estimado_min": 1.8
  },
  "sherlock": {
   "estado": "termino",
