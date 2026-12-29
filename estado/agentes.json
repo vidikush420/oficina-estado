@@ -61,12 +61,11 @@
   "estimado_min": 0.9
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:45:47-06:00",
-  "desde": "2026-12-28T18:42:13-06:00",
-  "que": "a mano: cola: - [ ] [producto] Respaldo diario automático de la hoja a una carpeta de Drive (se conservan 30) y función de importar el",
-  "resumen": "ORVI: PR #6 respaldo diario a Drive e importar v3",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52418988210",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:49:49-06:00",
+  "que": "a mano: cola: - [ ] [producto] Con la pantalla ya en app/: cambiar solo conecta(), escribir() y api() para que hablen con el backend;",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52420013522",
   "duraciones": [
    0.1,
    2.0,
