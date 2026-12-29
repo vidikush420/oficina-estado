@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T17:55:05-06:00",
-  "desde": "2026-12-28T17:52:59-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:01:08-06:00",
   "que": "corrida programada",
-  "resumen": "Revisé la tarea pendiente de la Bitácora (que beta se quedaba en la versión vieja). Ya se resolvió sola: beta tiene la versión 63 desde el 3 de diciembre. Solo marqué la tarea como cerrada en una nota",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.3,
