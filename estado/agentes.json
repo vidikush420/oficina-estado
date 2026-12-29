@@ -61,12 +61,11 @@
   "estimado_min": 0.9
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:38:12-06:00",
-  "desde": "2026-12-28T18:31:14-06:00",
-  "que": "a mano: cola: - [ ] [producto] Reglas en el servidor: autorizaciones, historial, semanas cerradas y permisos por rol (CLAUDE.md §5), c",
-  "resumen": "orvi: PR #5 reglas del servidor",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52417457425",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:42:13-06:00",
+  "que": "a mano: cola: - [ ] [producto] Respaldo diario automático de la hoja a una carpeta de Drive (se conservan 30) y función de importar el",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52418988210",
   "duraciones": [
    1.7,
    0.1,
