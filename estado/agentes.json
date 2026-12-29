@@ -65,7 +65,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T20:29:44-06:00",
   "que": "a mano: cola: - [ ] [producto] Copias locales de las librerías que hoy se bajan de internet (SheetJS, pdf.js, JSZip, PptxGenJS, jsPDF)",
-  "fase": "1/5 leyendo el proyecto",
+  "fase": "2/5 haciendo el cambio",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433430130",
   "duraciones": [
    1.0,
@@ -80,6 +80,6 @@
    3.6
   ],
   "estimado_min": 1.5,
-  "fase_desde": "2026-12-28T20:31:59-06:00"
+  "fase_desde": "2026-12-28T20:32:05-06:00"
  }
 }
