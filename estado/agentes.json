@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:22:28-06:00",
-  "desde": "2026-12-28T18:21:44-06:00",
-  "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
-  "resumen": "PR #95 → ya revisado en este head (NO PASA por workflows); sin acción",
-  "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52416129114",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:27:13-06:00",
+  "que": "revisando el PR #4 (chalan/2026-12-28-base-de-datos)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52416909147",
   "duraciones": [
    1.5,
    2.1,
