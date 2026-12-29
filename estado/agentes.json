@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:31:23-06:00",
-  "desde": "2026-12-28T20:30:03-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:36:09-06:00",
   "que": "corrida programada",
-  "resumen": "Revisé todos los proyectos buscando trabajo que solo se pueda hacer en la Mac y no encontré ninguno que pueda hacer sola. Lo que falta depende de ti: publicar el backend del Cotizador, pasar capturas",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.2,
