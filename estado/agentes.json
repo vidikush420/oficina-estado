@@ -62,12 +62,11 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:32:58-06:00",
-  "desde": "2026-12-28T20:29:44-06:00",
-  "que": "a mano: cola: - [ ] [producto] Copias locales de las librerías que hoy se bajan de internet (SheetJS, pdf.js, JSZip, PptxGenJS, jsPDF)",
-  "resumen": "cotizador-gmm: PR #7 con librerías locales en app/lib/",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433430130",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:35:52-06:00",
+  "que": "a mano: cola: - [ ] [producto] Completar backend/: acción corteCaja (docs/modelo.md §5) y anotar entrada y salida en el historial; ade",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52434202150",
   "duraciones": [
    1.1,
    0.8,
