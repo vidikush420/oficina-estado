@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:08:50-06:00",
-  "desde": "2026-12-28T18:07:31-06:00",
-  "que": "revisando el PR #3 (chalan/2026-12-28-docs-acceso)",
-  "resumen": "PR #3 cotizador-gmm → PASA, fusionado",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52414133855",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:11:08-06:00",
+  "que": "revisando el PR #4 (chalan/2026-12-28-base-de-datos)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52414567397",
   "duraciones": [
    1.5,
    2.1,
