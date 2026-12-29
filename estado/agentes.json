@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:20:53-06:00",
-  "desde": "2026-12-28T20:17:39-06:00",
-  "que": "revisando el PR #5 (chalan/2026-12-28-app-gera)",
-  "resumen": "PR #5 cotizador-gmm → PASA, fusionado",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52431874639",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:26:04-06:00",
+  "que": "revisando el PR #6 (chalan/2026-12-28-servicios-app)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52432942991",
   "duraciones": [
    1.5,
    2.1,
