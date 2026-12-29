@@ -42,12 +42,11 @@
   "estimado_min": 0.9
  },
  "aduana": {
-  "estado": "termino",
-  "cuando": "2026-12-28T21:12:11-06:00",
-  "desde": "2026-12-28T21:10:27-06:00",
-  "que": "revisando el PR #8 (claude/logo-entrada)",
-  "resumen": "PR #8 cotizador-gmm → PASA, fusionado",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52438809206",
+  "estado": "trabajando",
+  "desde": "2026-12-28T21:13:23-06:00",
+  "que": "revisando el PR #7 (chalan/2026-12-28-librerias-locales)",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433903058",
   "duraciones": [
    0.9,
    0.8,
