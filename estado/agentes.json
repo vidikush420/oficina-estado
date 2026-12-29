@@ -60,10 +60,10 @@
  },
  "chalan": {
   "estado": "trabajando",
-  "desde": "2026-12-28T18:14:18-06:00",
-  "que": "PR #4 devuelto por Aduana",
+  "desde": "2026-12-28T18:16:29-06:00",
+  "que": "a mano: cola: - [ ] [producto] Con el código ya en app/: reemplazar todo uso de window.claude (sample, db, downloads, user, desktop, h",
   "fase": "",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52415021556",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52415398461",
   "duraciones": [
    1.9,
    2.1,
