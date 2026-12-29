@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-29T09:56:19-06:00",
-  "desde": "2026-12-29T08:19:00-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-29T13:20:11-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que solo la Mac pudiera hacer: lo pendiente depende de ti (publicar el backend del Cotizador, datos de Thona). Aparte, la revisión automática de beta falló dos veces anoche al bajar",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.9,
