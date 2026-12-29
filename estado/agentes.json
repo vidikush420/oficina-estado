@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T20:23:17-06:00",
-  "desde": "2026-12-28T20:21:43-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T20:24:18-06:00",
   "que": "corrida programada",
-  "resumen": "Revisé todos los proyectos y no hay trabajo que me toque hoy: lo que queda en la Mac espera una decisión, un dato o una llave tuya, o toca la base de datos real, que no puedo tocar. Beta sigue funcion",
+  "fase": "",
   "url": "",
   "duraciones": [
    2.3,
