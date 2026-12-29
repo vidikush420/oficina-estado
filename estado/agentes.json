@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-29T14:16:26-06:00",
   "desde": "2026-12-29T13:20:11-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Otra vez no había nada que solo la Mac pudiera hacer: lo pendiente depende de ti (backend del Cotizador, datos de Thona). La revisión automática de beta sigue sin poder conectarse a GitHub desde ayer",
   "url": "",
   "duraciones": [
-   0.9,
    1.6,
    0.8,
    1.3,
@@ -15,9 +15,10 @@
    0.5,
    2.1,
    45.0,
-   97.3
+   97.3,
+   56.2
   ],
-  "estimado_min": 1.4
+  "estimado_min": 1.5
  },
  "sherlock": {
   "estado": "termino",
