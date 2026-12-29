@@ -57,9 +57,11 @@
   "estimado_min": 1.2
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T18:05:21-06:00",
   "desde": "2026-12-28T18:03:21-06:00",
   "que": "",
+  "resumen": "ORVI: PR #3 abierto (login en backend/)",
   "url": "",
   "duraciones": [
    0.7,
@@ -68,10 +70,9 @@
    1.9,
    2.1,
    1.7,
-   0.1
+   0.1,
+   2.0
   ],
-  "fase": "5/5 registrando en la oficina",
-  "fase_desde": "2026-12-28T18:05:10-06:00",
   "estimado_min": 1.9
  }
 }
