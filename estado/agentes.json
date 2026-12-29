@@ -62,13 +62,13 @@
   "estimado_min": 1.1
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T20:32:58-06:00",
   "desde": "2026-12-28T20:29:44-06:00",
   "que": "a mano: cola: - [ ] [producto] Copias locales de las librerías que hoy se bajan de internet (SheetJS, pdf.js, JSZip, PptxGenJS, jsPDF)",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "cotizador-gmm: PR #7 con librerías locales en app/lib/",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433430130",
   "duraciones": [
-   1.0,
    1.1,
    0.8,
    1.3,
@@ -77,9 +77,9 @@
    7.0,
    3.6,
    2.4,
-   3.6
+   3.6,
+   3.2
   ],
-  "estimado_min": 1.5,
-  "fase_desde": "2026-12-28T20:32:50-06:00"
+  "estimado_min": 2.0
  }
 }
