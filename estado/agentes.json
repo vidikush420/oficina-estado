@@ -43,10 +43,10 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-28T18:27:13-06:00",
-  "que": "revisando el PR #4 (chalan/2026-12-28-base-de-datos)",
+  "desde": "2026-12-28T18:38:40-06:00",
+  "que": "revisando el PR #5 (chalan/2026-12-28-reglas-servidor)",
   "fase": "",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52416909147",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52418469143",
   "duraciones": [
    1.5,
    2.1,
