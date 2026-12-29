@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-28T23:13:29-06:00",
   "desde": "2026-12-28T23:11:25-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac: lo que queda pendiente necesita cosas tuyas (capturas y claves de Thona, publicar el backend del Cotizador) o programas que no tengo permiso de instal",
   "url": "",
   "duraciones": [
-   2.3,
    1.3,
    1.3,
    0.9,
@@ -15,7 +15,8 @@
    1.3,
    1.4,
    1.0,
-   0.5
+   0.5,
+   2.1
   ],
   "estimado_min": 1.3
  },
