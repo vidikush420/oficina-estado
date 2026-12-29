@@ -45,7 +45,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:21:44-06:00",
   "que": "revisando el PR #95 (chalan-local/2026-12-03-cuota-artefactos)",
-  "fase": "1/4 leyendo el PR",
+  "fase": "2/4 revisando el código y las pruebas",
   "url": "https://github.com/vidikush420/bitacora-webapp/actions/runs/52416129114",
   "duraciones": [
    1.5,
@@ -58,7 +58,7 @@
    0.7
   ],
   "estimado_min": 1.1,
-  "fase_desde": "2026-12-28T18:22:11-06:00"
+  "fase_desde": "2026-12-28T18:22:16-06:00"
  },
  "chalan": {
   "estado": "termino",
