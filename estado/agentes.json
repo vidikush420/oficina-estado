@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:17:51-06:00",
-  "desde": "2026-12-28T18:16:35-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:19:42-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no había nada que yo pudiera hacer: todo lo pendiente espera a que tú hagas algo (liberar espacio en GitHub, dar llaves o capturas) o está pausado. Lo que sí noté: la máquina que sube cambios a la",
+  "fase": "",
   "url": "",
   "duraciones": [
    5.6,
