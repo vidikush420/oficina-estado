@@ -43,10 +43,10 @@
  },
  "aduana": {
   "estado": "trabajando",
-  "desde": "2026-12-28T21:13:23-06:00",
-  "que": "revisando el PR #7 (chalan/2026-12-28-librerias-locales)",
+  "desde": "2026-12-28T21:15:21-06:00",
+  "que": "revisando el PR #7 (chalan/2026-12-28-corte-caja)",
   "fase": "",
-  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52433903058",
+  "url": "https://github.com/vidikush420/orvi/actions/runs/52439464501",
   "duraciones": [
    0.9,
    0.8,
