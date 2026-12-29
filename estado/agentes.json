@@ -45,7 +45,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T20:17:39-06:00",
   "que": "revisando el PR #5 (chalan/2026-12-28-app-gera)",
-  "fase": "3/4 veredicto y fusión",
+  "fase": "4/4 registrando en la oficina",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52431874639",
   "duraciones": [
    1.5,
@@ -59,7 +59,7 @@
    0.7
   ],
   "estimado_min": 0.9,
-  "fase_desde": "2026-12-28T20:20:32-06:00"
+  "fase_desde": "2026-12-28T20:20:47-06:00"
  },
  "chalan": {
   "estado": "termino",
