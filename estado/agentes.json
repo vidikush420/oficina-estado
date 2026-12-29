@@ -58,10 +58,11 @@
   "estimado_min": 1.2
  },
  "chalan": {
-  "estado": "trabajando",
+  "estado": "fallo",
+  "cuando": "2026-12-28T18:06:21-06:00",
   "desde": "2026-12-28T18:05:23-06:00",
   "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
-  "fase": "5/5 registrando en la oficina",
+  "resumen": "cotizador-gmm: docs/acceso.md bloqueado, sin lectura de bitacora-webapp (404)",
   "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52413772977",
   "duraciones": [
    0.7,
@@ -71,9 +72,9 @@
    2.1,
    1.7,
    0.1,
-   2.0
+   2.0,
+   1.0
   ],
-  "estimado_min": 1.9,
-  "fase_desde": "2026-12-28T18:06:08-06:00"
+  "estimado_min": 1.9
  }
 }
