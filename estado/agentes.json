@@ -57,12 +57,11 @@
   "estimado_min": 1.2
  },
  "chalan": {
-  "estado": "termino",
-  "cuando": "2026-12-28T18:00:33-06:00",
-  "desde": "2026-12-28T17:58:49-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-28T18:01:16-06:00",
   "que": "a mano: sin texto",
-  "resumen": "ORVI: PR #2 con docs/modelo.md",
-  "url": "https://github.com/vidikush420/orvi/actions/runs/52412445171",
+  "fase": "",
+  "url": "https://github.com/vidikush420/cotizador-gmm/actions/runs/52412448757",
   "duraciones": [
    0.7,
    3.1,
