@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-29T14:16:26-06:00",
-  "desde": "2026-12-29T13:20:11-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-29T16:17:56-06:00",
   "que": "corrida programada",
-  "resumen": "Otra vez no había nada que solo la Mac pudiera hacer: lo pendiente depende de ti (backend del Cotizador, datos de Thona). La revisión automática de beta sigue sin poder conectarse a GitHub desde ayer",
+  "fase": "",
   "url": "",
   "duraciones": [
    1.6,
