@@ -64,7 +64,7 @@
   "estado": "trabajando",
   "desde": "2026-12-28T18:31:14-06:00",
   "que": "a mano: cola: - [ ] [producto] Reglas en el servidor: autorizaciones, historial, semanas cerradas y permisos por rol (CLAUDE.md §5), c",
-  "fase": "4/5 abriendo el PR",
+  "fase": "5/5 registrando en la oficina",
   "url": "https://github.com/vidikush420/orvi/actions/runs/52417457425",
   "duraciones": [
    2.1,
@@ -79,6 +79,6 @@
    0.8
   ],
   "estimado_min": 1.2,
-  "fase_desde": "2026-12-28T18:37:54-06:00"
+  "fase_desde": "2026-12-28T18:38:05-06:00"
  }
 }
