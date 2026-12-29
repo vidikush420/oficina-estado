@@ -59,7 +59,7 @@
  },
  "chalan": {
   "estado": "fallo",
-  "cuando": "2026-12-28T18:06:21-06:00",
+  "cuando": "2026-12-28T18:06:32-06:00",
   "desde": "2026-12-28T18:05:23-06:00",
   "que": "a mano: cola: - [ ] [producto] Escribir docs/acceso.md: cómo entra hoy un usuario a la Bitácora (acción de entrada del puente, token d",
   "resumen": "cotizador-gmm: docs/acceso.md bloqueado, sin lectura de bitacora-webapp (404)",
@@ -73,8 +73,9 @@
    1.7,
    0.1,
    2.0,
-   1.0
+   1.0,
+   1.1
   ],
-  "estimado_min": 1.9
+  "estimado_min": 1.8
  }
 }
