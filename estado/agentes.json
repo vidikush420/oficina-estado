@@ -1,9 +1,10 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-30T08:31:37-06:00",
   "desde": "2026-12-30T03:32:54-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer solo en la Mac: lo pendiente espera a que tú decidas o autorices algo. Además la conexión a GitHub estuvo muy lenta durante la corrida. No cambié nada. Lo útil q",
   "url": "",
   "duraciones": [
    1.0,
