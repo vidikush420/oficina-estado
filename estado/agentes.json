@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-29T19:07:49-06:00",
   "desde": "2026-12-29T19:01:16-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer en la Mac sin que Miguel antes diera algo. Lo pendiente de Miguel: aprobar los cambios #95 y #96 de la Bitácora, la llave de la API del Cotizador, y las capturas",
   "url": "",
   "duraciones": [
-   0.8,
    1.3,
    1.4,
    1.0,
@@ -15,9 +15,10 @@
    45.0,
    97.3,
    56.2,
-   89.4
+   89.4,
+   6.5
   ],
-  "estimado_min": 1.8
+  "estimado_min": 4.3
  },
  "sherlock": {
   "estado": "termino",
