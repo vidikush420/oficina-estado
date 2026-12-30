@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-29T22:10:28-06:00",
   "que": "veredicto de beta",
-  "fase": "3/5 corriendo la lista de renglones",
+  "fase": "4/5 escribiendo el reporte y el botón",
   "url": "",
   "duraciones": [
    1.3,
@@ -39,7 +39,7 @@
    1.4
   ],
   "estimado_min": 3.9,
-  "fase_desde": "2026-12-29T23:10:55-06:00"
+  "fase_desde": "2026-12-29T23:11:11-06:00"
  },
  "aduana": {
   "estado": "trabajando",
