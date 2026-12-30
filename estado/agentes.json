@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-30T13:16:26-06:00",
   "desde": "2026-12-30T13:15:04-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Revisé todos los proyectos y no hay nada que yo pueda hacer hoy en la Mac. Lo que queda espera a que tú des una llave, unas capturas o reanudes Marea, o necesita programas que no tengo permiso de inst",
   "url": "",
   "duraciones": [
-   45.0,
    97.3,
    56.2,
    89.4,
@@ -15,9 +15,10 @@
    40.9,
    25.2,
    1.3,
-   0.6
+   0.6,
+   1.4
   ],
-  "estimado_min": 33.0
+  "estimado_min": 16.4
  },
  "sherlock": {
   "estado": "termino",
