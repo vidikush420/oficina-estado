@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-30T16:15:45-06:00",
   "desde": "2026-12-30T16:15:07-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no hay nada que yo pueda hacer solo en la Mac; lo pendiente depende de ti. Lo más útil sigue siendo aprobar los dos cambios #95 y #96 de la Bitácora. No toqué nada.",
   "url": "",
   "duraciones": [
-   56.2,
    89.4,
    6.5,
    7.7,
@@ -15,9 +15,10 @@
    1.3,
    0.6,
    1.4,
-   1.2
+   1.2,
+   0.6
   ],
-  "estimado_min": 7.1
+  "estimado_min": 4.0
  },
  "sherlock": {
   "estado": "termino",
