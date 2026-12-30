@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-29T23:53:17-06:00",
   "desde": "2026-12-29T23:12:26-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no había nada que yo pudiera hacer solo en la Mac: lo que quedaba pendiente espera a que tú decidas o pegues algo. Lo más útil que puedes hacer: fusionar los PR #95 y #96 de la Bitácora (arreglan",
   "url": "",
   "duraciones": [
-   1.4,
    1.0,
    0.5,
    2.1,
@@ -15,9 +15,10 @@
    56.2,
    89.4,
    6.5,
-   7.7
+   7.7,
+   40.9
   ],
-  "estimado_min": 7.1
+  "estimado_min": 24.3
  },
  "sherlock": {
   "estado": "termino",
