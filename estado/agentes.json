@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-31T12:16:27-06:00",
   "desde": "2026-12-31T12:01:33-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Hoy no hay nada que yo pueda hacer solo en la Mac. Lo pendiente depende de ti: publicar el backend del Cotizador con su llave, las capturas y accesos de Thona, la cuota de GitHub de la Bitácora y el a",
   "url": "",
   "duraciones": [
-   40.9,
    25.2,
    1.3,
    0.6,
@@ -15,7 +15,8 @@
    0.6,
    0.6,
    1.2,
-   0.9
+   0.9,
+   14.9
   ],
   "estimado_min": 1.2
  },
