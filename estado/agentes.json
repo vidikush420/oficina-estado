@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2026-12-30T20:05:08-06:00",
   "que": "veredicto de beta",
-  "fase": "1/5 arrancando el agente",
+  "fase": "2/5 leyendo instrucciones y estado de beta",
   "url": "",
   "duraciones": [
    231.1,
@@ -39,7 +39,7 @@
    1.0
   ],
   "estimado_min": 1.9,
-  "fase_desde": "2026-12-30T20:05:14-06:00"
+  "fase_desde": "2026-12-30T20:05:27-06:00"
  },
  "aduana": {
   "estado": "trabajando",
