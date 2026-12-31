@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-31T15:48:57-06:00",
   "desde": "2026-12-31T13:16:23-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Revisé todos los proyectos y no hay trabajo que me toque hoy. Las dos tareas pendientes de la Bitácora requieren cambiar los workflows (el mecanismo automático de GitHub), que tengo prohibido tocar; l",
   "url": "",
   "duraciones": [
-   25.2,
    1.3,
    0.6,
    1.4,
@@ -15,7 +15,8 @@
    0.6,
    1.2,
    0.9,
-   14.9
+   14.9,
+   152.6
   ],
   "estimado_min": 1.2
  },
