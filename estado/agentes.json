@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2026-12-31T08:57:49-06:00",
-  "desde": "2026-12-31T08:56:56-06:00",
+  "estado": "trabajando",
+  "desde": "2026-12-31T11:58:13-06:00",
   "que": "corrida programada",
-  "resumen": "Hoy no hay nada que yo pueda hacer solo en la Mac; lo que queda pendiente depende de ti (contraseñas de Thona, llave del Cotizador, cuota de GitHub de la Bitácora, y el cambio en Cloudflare para que e",
+  "fase": "",
   "url": "",
   "duraciones": [
    40.9,
