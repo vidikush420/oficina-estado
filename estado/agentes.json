@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2026-12-31T23:06:51-06:00",
   "desde": "2026-12-31T19:22:33-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Revisé todos los proyectos y no hay ningún trabajo que yo pueda hacer en la Mac ahora mismo. Lo que queda depende de ti: fusionar los dos cambios de Bitácora (#95 y #96, ya revisados y seguros) y, par",
   "url": "",
   "duraciones": [
-   1.3,
    0.6,
    1.4,
    1.2,
@@ -15,7 +15,8 @@
    1.2,
    0.9,
    14.9,
-   152.6
+   152.6,
+   224.3
   ],
   "estimado_min": 1.2
  },
