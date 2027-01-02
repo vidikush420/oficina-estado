@@ -1,12 +1,12 @@
 {
  "chalan-local": {
-  "estado": "trabajando",
+  "estado": "termino",
+  "cuando": "2027-01-01T20:57:02-06:00",
   "desde": "2027-01-01T20:56:13-06:00",
   "que": "corrida programada",
-  "fase": "",
+  "resumen": "Volví a revisar y no hay nada nuevo que yo pueda hacer en la Mac. Siguen pendientes de ti los dos cambios de la Bitácora (#95 y #96) y las llaves o capturas de Cotizador y Siniestros. No toqué nada.",
   "url": "",
   "duraciones": [
-   0.6,
    0.6,
    1.2,
    0.9,
@@ -15,6 +15,7 @@
    224.3,
    1.4,
    1.1,
+   0.8,
    0.8
   ],
   "estimado_min": 1.1
