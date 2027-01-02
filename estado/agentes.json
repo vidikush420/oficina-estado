@@ -1,10 +1,9 @@
 {
  "chalan-local": {
-  "estado": "termino",
-  "cuando": "2027-01-01T19:18:21-06:00",
-  "desde": "2027-01-01T19:17:31-06:00",
+  "estado": "trabajando",
+  "desde": "2027-01-01T20:56:13-06:00",
   "que": "corrida programada",
-  "resumen": "Volví a revisar todos los proyectos y no hay nada que solo yo pueda hacer en la Mac. Lo pendiente depende de ti: aprobar los dos cambios de la Bitácora (#95 y #96) y dar las llaves y capturas que pide",
+  "fase": "",
   "url": "",
   "duraciones": [
    0.6,
