@@ -24,7 +24,7 @@
   "estado": "trabajando",
   "desde": "2027-01-01T22:30:42-06:00",
   "que": "veredicto de beta",
-  "fase": "2/5 leyendo instrucciones y estado de beta",
+  "fase": "3/5 corriendo la lista de renglones",
   "url": "",
   "duraciones": [
    1.2,
@@ -39,7 +39,7 @@
    1.5
   ],
   "estimado_min": 33.4,
-  "fase_desde": "2027-01-01T23:18:01-06:00"
+  "fase_desde": "2027-01-01T23:18:23-06:00"
  },
  "aduana": {
   "estado": "trabajando",
